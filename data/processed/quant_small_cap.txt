@@ -63,7 +63,7 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+14.23
++14.49
 %
 3Y annualised
 +0.72
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹63,958 |  | + 6.60 %
-3 years | ₹1,80,000 | ₹2,01,091 |  | + 11.72 %
-5 years | ₹3,00,000 | ₹4,44,083 |  | + 48.03 %
-10 years | ₹6,00,000 | ₹21,49,294 |  | + 258.22 %
+1 year | ₹60,000 | ₹64,337 |  | + 7.23 %
+3 years | ₹1,80,000 | ₹2,02,422 |  | + 12.46 %
+5 years | ₹3,00,000 | ₹4,46,948 |  | + 48.98 %
+10 years | ₹6,00,000 | ₹21,64,277 |  | + 260.71 %
 [TABLE END]
 Holdings (
 115
@@ -225,9 +225,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +14.2% | +18.0% | +20.0% | +17.1%
-Category average ( Equity Small Cap ) | +13.3% | +15.7% | +18.4% | +19.9%
-Rank ( Equity Small Cap ) | 13 | 5 | -- | --
+Fund returns | +14.5% | +18.1% | +20.1% | +17.2%
+Category average ( Equity Small Cap ) | +13.5% | +15.8% | +18.4% | +20.0%
+Rank ( Equity Small Cap ) | 10 | 5 | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -252,11 +252,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Small Cap Fund Direct Growth | +20.65% | +21.46% | 16,319.58
- | Bandhan Small Cap Fund Direct Growth | +8.47% | +20.87% | 35,203.84
- | ITI Small Cap Fund Direct Growth | +19.07% | +20.67% | 3,597.03
- | Sundaram Small Cap Fund Direct Growth | +8.98% | +13.28% | 3,862.20
- | Nippon India Small Cap Fund Direct Growth | +6.49% | +12.33% | 76,902.83
+ | Invesco India Small Cap Fund Direct Growth | +21.24% | +21.51% | 16,319.58
+ | Bandhan Small Cap Fund Direct Growth | +9.25% | +21.01% | 35,203.84
+ | ITI Small Cap Fund Direct Growth | +20.09% | +20.85% | 3,597.03
+ | Sundaram Small Cap Fund Direct Growth | +9.78% | +13.28% | 3,862.20
+ | Nippon India Small Cap Fund Direct Growth | +7.30% | +12.49% | 76,902.83
 Compare
 [TABLE END]
 Fund management

@@ -63,7 +63,7 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+15.03
++14.59
 %
 3Y annualised
 -1.12
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹64,149 |  | + 6.92 %
-3 years | ₹1,80,000 | ₹2,02,934 |  | + 12.74 %
-5 years | ₹3,00,000 | ₹4,24,592 |  | + 41.53 %
-10 years | ₹6,00,000 | ₹16,96,501 |  | + 182.75 %
+1 year | ₹60,000 | ₹63,501 |  | + 5.83 %
+3 years | ₹1,80,000 | ₹2,00,724 |  | + 11.51 %
+5 years | ₹3,00,000 | ₹4,19,842 |  | + 39.95 %
+10 years | ₹6,00,000 | ₹16,77,609 |  | + 179.60 %
 [TABLE END]
 Holdings (
 46
@@ -156,9 +156,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.0% | +14.9% | +19.9% | +18.3%
-Category average ( Equity Flexi Cap ) | +12.9% | +12.3% | +14.8% | +14.4%
-Rank ( Equity Flexi Cap ) | 19 | -- | -- | --
+Fund returns | +14.6% | +14.6% | +19.8% | +18.2%
+Category average ( Equity Flexi Cap ) | +12.8% | +12.2% | +14.7% | +14.3%
+Rank ( Equity Flexi Cap ) | 14 | -- | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -187,11 +187,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | ITI Flexi Cap Fund Direct Growth | +15.76% | +19.22% | 1,620.64
- | HDFC Flexi Cap Direct Plan Growth | +6.34% | +17.88% | 1,10,441.27
- | 360 ONE Flexicap Fund Direct Growth | +9.70% | +17.39% | 2,200.58
- | Bank of India Flexi Cap Fund Direct Growth | +10.62% | +17.31% | 3,137.40
- | HSBC Flexi Cap Fund Direct Growth | +7.38% | +15.87% | 5,610.75
+ | ITI Flexi Cap Fund Direct Growth | +15.71% | +19.14% | 1,620.64
+ | HDFC Flexi Cap Direct Plan Growth | +5.64% | +17.56% | 1,10,441.27
+ | Bank of India Flexi Cap Fund Direct Growth | +11.18% | +17.43% | 3,137.40
+ | 360 ONE Flexicap Fund Direct Growth | +9.18% | +17.21% | 2,200.58
+ | HSBC Flexi Cap Fund Direct Growth | +7.19% | +15.74% | 5,610.75
 Compare
 [TABLE END]
 Fund management
