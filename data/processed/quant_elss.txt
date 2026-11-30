@@ -148,7 +148,7 @@ Returns and rankings
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +13.8% | +14.7% | +20.7% | +19.5%
 Category average ( Equity ELSS ) | +12.3% | +12.2% | +14.7% | +17.3%
-Rank ( Equity ELSS ) | 9 | 3 | 1 | --
+Rank ( Equity ELSS ) | 11 | 4 | 1 | --
 [TABLE END]
 Understand terms
 Expense ratio

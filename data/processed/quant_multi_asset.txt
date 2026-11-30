@@ -206,7 +206,7 @@ Compare similar funds
  | Quant Multi Asset Allocation Fund Direct Growth | +5.72% | +18.61% | 6,685.48
  | DSP Multi Asset Allocation Fund Direct Growth | +7.53% | +17.23% | 10,837.57
  | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +7.03% | +15.84% | 9,294.29
- | SBI Multi Asset Allocation Fund Direct Growth | +3.88% | +14.04% | 20,692.53
+ | SBI Multi Asset Allocation Fund Direct Growth | +3.87% | +14.08% | 20,692.53
  | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.50% | +13.54% | 82,433.47
 Compare
 [TABLE END]
