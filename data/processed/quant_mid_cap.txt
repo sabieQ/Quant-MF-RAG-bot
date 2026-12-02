@@ -63,20 +63,20 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+8.11
++7.78
 %
 3Y annualised
-+0.76
++0.28
 %
 1D
-NAV: 30 Nov '26
-₹244.08
+NAV: 02 Dec '26
+₹242.75
 Min. for SIP
 ₹1,000
 Fund size (AUM)
 ₹7,477.70 Cr
 Expense ratio
-1.17%
+1.16%
 Rating
 2
 Return calculator
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹61,590 |  | + 2.65 %
-3 years | ₹1,80,000 | ₹1,83,940 |  | + 2.19 %
-5 years | ₹3,00,000 | ₹3,86,613 |  | + 28.87 %
-10 years | ₹6,00,000 | ₹15,93,091 |  | + 165.52 %
+1 year | ₹60,000 | ₹61,950 |  | + 3.25 %
+3 years | ₹1,80,000 | ₹1,83,434 |  | + 1.91 %
+5 years | ₹3,00,000 | ₹3,86,054 |  | + 28.68 %
+10 years | ₹6,00,000 | ₹15,98,190 |  | + 166.37 %
 [TABLE END]
 Holdings (
 38
@@ -148,7 +148,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +8.1% | +14.6% | +18.5% | +16.1%
+Fund returns | +7.8% | +14.3% | +18.5% | +16.1%
 Category average ( Equity Mid Cap ) | +14.6% | +15.7% | +17.3% | +18.4%
 Rank ( Equity Mid Cap ) | 37 | 19 | -- | --
 [TABLE END]
@@ -177,11 +177,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Mid Cap Fund Direct Growth | +13.57% | +24.11% | 15,831.37
- | HSBC Midcap Fund Direct Growth | +18.29% | +20.90% | 16,771.54
- | WhiteOak Capital Mid Cap Fund Direct Growth | +10.57% | +19.50% | 7,785.51
- | Edelweiss Mid Cap Direct Plan Growth | +5.90% | +18.51% | 18,724.52
- | Nippon India Growth Mid Cap Fund Direct Growth | +7.70% | +16.16% | 48,905.07
+ | Invesco India Mid Cap Fund Direct Growth | +12.81% | +23.18% | 15,831.37
+ | HSBC Midcap Fund Direct Growth | +17.78% | +20.43% | 16,771.54
+ | WhiteOak Capital Mid Cap Fund Direct Growth | +10.51% | +19.22% | 7,785.51
+ | Edelweiss Mid Cap Direct Plan Growth | +5.20% | +17.85% | 18,724.52
+ | Nippon India Growth Mid Cap Fund Direct Growth | +6.99% | +15.43% | 48,905.07
 Compare
 [TABLE END]
 Fund management
@@ -439,7 +439,7 @@ Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
 About
 Quant Mid Cap Fund Direct Growth
-Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 30 Nov 2026 is ₹244.08.
+Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 02 Dec 2026 is ₹242.75.
 The Quant Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 0.50% if redeemed within 3 months.
 ;
 Investment Objective
@@ -520,7 +520,7 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.2.4
+8.2.6
 Share Market
 Indices
 F&O

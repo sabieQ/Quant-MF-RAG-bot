@@ -5,7 +5,7 @@
     "scheme_name": "Quant Small Cap Fund – Direct Plan Growth",
     "category": "Small Cap",
     "document_type": "HTML",
-    "scrape_date": "2026-12-01T13:34:19.309728+00:00",
+    "scrape_date": "2026-12-02T19:37:50.698262+00:00",
     "elss_lock_in": null
   },
   {
@@ -14,7 +14,7 @@
     "scheme_name": "Quant ELSS Tax Saver Fund – Direct Growth",
     "category": "ELSS",
     "document_type": "HTML",
-    "scrape_date": "2026-12-01T13:34:21.790137+00:00",
+    "scrape_date": "2026-12-02T19:37:53.122775+00:00",
     "elss_lock_in": "3 Years"
   },
   {
@@ -23,7 +23,7 @@
     "scheme_name": "Quant Multi Asset Allocation Fund – Direct Growth",
     "category": "Multi Asset",
     "document_type": "HTML",
-    "scrape_date": "2026-12-01T13:34:25.307326+00:00",
+    "scrape_date": "2026-12-02T19:37:55.714679+00:00",
     "elss_lock_in": null
   },
   {
@@ -32,7 +32,7 @@
     "scheme_name": "Quant Mid Cap Fund – Direct Growth",
     "category": "Mid Cap",
     "document_type": "HTML",
-    "scrape_date": "2026-12-01T13:34:28.439240+00:00",
+    "scrape_date": "2026-12-02T19:37:58.409530+00:00",
     "elss_lock_in": null
   },
   {
@@ -41,7 +41,7 @@
     "scheme_name": "Quant Flexi Cap Fund – Direct Growth",
     "category": "Flexi Cap",
     "document_type": "HTML",
-    "scrape_date": "2026-12-01T13:34:30.821363+00:00",
+    "scrape_date": "2026-12-02T19:38:00.869330+00:00",
     "elss_lock_in": null
   }
 ]

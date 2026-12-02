@@ -63,31 +63,31 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+13.49
++13.18
 %
 3Y annualised
-+1.16
+-0.38
 %
 1D
-NAV: 30 Nov '26
-₹473.09
+NAV: 02 Dec '26
+₹469.18
 Min. for SIP
 ₹500
 Fund size (AUM)
 ₹12,782.76 Cr
 Expense ratio
-1.29%
+1.26%
 Rating
-4
+3
 Return calculator
 Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹64,867 |  | + 8.11 %
-3 years | ₹1,80,000 | ₹2,06,537 |  | + 14.74 %
-5 years | ₹3,00,000 | ₹4,24,897 |  | + 41.63 %
-10 years | ₹6,00,000 | ₹18,08,678 |  | + 201.45 %
+1 year | ₹60,000 | ₹64,978 |  | + 8.30 %
+3 years | ₹1,80,000 | ₹2,05,045 |  | + 13.91 %
+5 years | ₹3,00,000 | ₹4,22,969 |  | + 40.99 %
+10 years | ₹6,00,000 | ₹18,02,894 |  | + 200.48 %
 [TABLE END]
 Holdings (
 36
@@ -146,9 +146,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.5% | +15.4% | +20.7% | +19.6%
+Fund returns | +13.2% | +14.9% | +20.7% | +19.6%
 Category average ( Equity ELSS ) | +12.3% | +12.2% | +14.7% | +17.3%
-Rank ( Equity ELSS ) | 12 | 4 | 1 | --
+Rank ( Equity ELSS ) | 11 | 4 | 1 | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -425,7 +425,7 @@ Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
 About
 Quant ELSS Tax Saver Fund Direct Growth
-Quant ELSS Tax Saver Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant ELSS Tax Saver Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 30 Nov 2026 is ₹473.09.
+Quant ELSS Tax Saver Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant ELSS Tax Saver Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 02 Dec 2026 is ₹469.18.
 The Quant ELSS Tax Saver Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ;
 Investment Objective
@@ -506,7 +506,7 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.2.4
+8.2.6
 Share Market
 Indices
 F&O
