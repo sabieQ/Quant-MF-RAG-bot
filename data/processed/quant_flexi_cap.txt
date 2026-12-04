@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+13.62
++13.65
 %
 3Y annualised
--0.88
++0.13
 %
 1D
 NAV: 03 Dec '26
@@ -156,7 +156,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.6% | +14.4% | +19.5% | +18.1%
+Fund returns | +13.7% | +14.6% | +19.5% | +18.1%
 Category average ( Equity Flexi Cap ) | +12.8% | +12.2% | +14.7% | +14.3%
 Rank ( Equity Flexi Cap ) | 17 | -- | -- | --
 [TABLE END]
@@ -187,11 +187,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | ITI Flexi Cap Fund Direct Growth | +17.36% | +18.60% | 1,620.64
- | Helios Flexi Cap Fund Direct Growth | +8.52% | +17.74% | 9,057.32
- | HDFC Flexi Cap Direct Plan Growth | +6.70% | +16.68% | 1,10,441.27
- | Bank of India Flexi Cap Fund Direct Growth | +13.26% | +16.62% | 3,137.40
- | HSBC Flexi Cap Fund Direct Growth | +8.38% | +15.19% | 5,610.75
+ | ITI Flexi Cap Fund Direct Growth | +18.39% | +18.70% | 1,620.64
+ | Helios Flexi Cap Fund Direct Growth | +9.79% | +17.92% | 9,057.32
+ | HDFC Flexi Cap Direct Plan Growth | +6.99% | +16.75% | 1,10,441.27
+ | Bank of India Flexi Cap Fund Direct Growth | +14.46% | +16.72% | 3,137.40
+ | HSBC Flexi Cap Fund Direct Growth | +9.29% | +15.20% | 5,610.75
 Compare
 [TABLE END]
 Fund management
@@ -226,6 +226,7 @@ Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
 Quant Income Plus Arbitrage Active FoF Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 CFA Level III, BSc (Hons) in Economics, MSc in Behavioural & Experimental Economics
 Experience
@@ -256,6 +257,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 Bachelor of Computer Science, MBA from IME Pune.
 Experience
@@ -293,6 +295,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -338,6 +341,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -407,6 +411,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -447,6 +452,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 Graduate - Sydenham College of Commerce and Economics, Mumbai, CFA - ICFAI
 Experience

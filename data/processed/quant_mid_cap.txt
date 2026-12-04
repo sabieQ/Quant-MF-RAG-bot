@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+7.48
++7.70
 %
 3Y annualised
--0.82
++0.62
 %
 1D
 NAV: 03 Dec '26
@@ -148,7 +148,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.5% | +14.0% | +18.5% | +16.1%
+Fund returns | +7.7% | +14.2% | +18.6% | +16.1%
 Category average ( Equity Mid Cap ) | +14.6% | +15.7% | +17.3% | +18.4%
 Rank ( Equity Mid Cap ) | 37 | 19 | -- | --
 [TABLE END]
@@ -177,11 +177,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Mid Cap Fund Direct Growth | +12.57% | +22.96% | 15,831.37
- | HSBC Midcap Fund Direct Growth | +17.43% | +20.09% | 16,771.54
- | WhiteOak Capital Mid Cap Fund Direct Growth | +10.04% | +18.92% | 7,785.51
- | Edelweiss Mid Cap Direct Plan Growth | +4.84% | +17.59% | 18,724.52
- | Nippon India Growth Mid Cap Fund Direct Growth | +6.11% | +15.02% | 48,905.07
+ | Invesco India Mid Cap Fund Direct Growth | +14.27% | +23.30% | 15,831.37
+ | HSBC Midcap Fund Direct Growth | +18.91% | +20.23% | 16,771.54
+ | WhiteOak Capital Mid Cap Fund Direct Growth | +11.28% | +19.03% | 7,785.51
+ | Edelweiss Mid Cap Direct Plan Growth | +5.79% | +17.62% | 18,724.52
+ | Nippon India Growth Mid Cap Fund Direct Growth | +7.53% | +15.15% | 48,905.07
 Compare
 [TABLE END]
 Fund management
@@ -216,6 +216,7 @@ Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
 Quant Income Plus Arbitrage Active FoF Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 CFA Level III, BSc (Hons) in Economics, MSc in Behavioural & Experimental Economics
 Experience
@@ -246,6 +247,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 Bachelor of Computer Science, MBA from IME Pune.
 Experience
@@ -283,6 +285,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -328,6 +331,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -397,6 +401,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -437,6 +442,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Mid Cap Fund Direct Growth
 Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 03 Dec 2026 is ₹244.26.

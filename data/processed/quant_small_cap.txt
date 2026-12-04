@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+13.40
++13.56
 %
 3Y annualised
--0.15
++0.46
 %
 1D
 NAV: 03 Dec '26
@@ -225,7 +225,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.4% | +18.0% | +20.1% | +17.2%
+Fund returns | +13.6% | +18.1% | +20.1% | +17.2%
 Category average ( Equity Small Cap ) | +13.5% | +15.8% | +18.4% | +20.0%
 Rank ( Equity Small Cap ) | 14 | 5 | -- | --
 [TABLE END]
@@ -252,11 +252,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Small Cap Fund Direct Growth | +22.34% | +20.59% | 16,319.58
- | ITI Small Cap Fund Direct Growth | +22.36% | +20.45% | 3,597.03
- | Bandhan Small Cap Fund Direct Growth | +10.38% | +20.20% | 35,203.84
- | Quant Small Cap Fund Direct Plan Growth | +10.73% | +13.40% | 33,809.27
- | Nippon India Small Cap Fund Direct Growth | +8.97% | +12.16% | 76,902.83
+ | Invesco India Small Cap Fund Direct Growth | +23.24% | +20.74% | 16,319.58
+ | ITI Small Cap Fund Direct Growth | +23.87% | +20.63% | 3,597.03
+ | Bandhan Small Cap Fund Direct Growth | +10.90% | +20.06% | 35,203.84
+ | Quant Small Cap Fund Direct Plan Growth | +12.20% | +13.56% | 33,809.27
+ | Nippon India Small Cap Fund Direct Growth | +10.05% | +12.24% | 76,902.83
 Compare
 [TABLE END]
 Fund management
@@ -291,6 +291,7 @@ Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
 Quant Income Plus Arbitrage Active FoF Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 CFA Level III, BSc (Hons) in Economics, MSc in Behavioural & Experimental Economics
 Experience
@@ -321,6 +322,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 Education
 Bachelor of Computer Science, MBA from IME Pune.
 Experience
@@ -358,6 +360,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -403,6 +406,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -472,6 +476,7 @@ Quant Commodities Fund Direct Growth
 Quant Consumption Fund Direct Growth
 Quant PSU Fund Direct Growth
 Quant Equity Savings Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
@@ -512,6 +517,7 @@ Quant Nifty 50 Index Fund Direct Growth
 Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Small Cap Fund Direct Plan Growth
 Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 03 Dec 2026 is ₹310.14.
