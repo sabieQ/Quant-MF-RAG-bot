@@ -63,14 +63,14 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+17.62
++17.83
 %
 3Y annualised
-+0.58
+-0.53
 %
 1D
-NAV: 03 Dec '26
-₹174.65
+NAV: 04 Dec '26
+₹173.72
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹59,104 |  | -1.49 %
-3 years | ₹1,80,000 | ₹2,05,876 |  | + 14.38 %
-5 years | ₹3,00,000 | ₹4,41,550 |  | + 47.18 %
-10 years | ₹6,00,000 | ₹17,45,148 |  | + 190.86 %
+1 year | ₹60,000 | ₹59,445 |  | -0.92 %
+3 years | ₹1,80,000 | ₹2,07,027 |  | + 15.02 %
+5 years | ₹3,00,000 | ₹4,43,871 |  | + 47.96 %
+10 years | ₹6,00,000 | ₹17,54,484 |  | + 192.41 %
 [TABLE END]
 Holdings (
 64
@@ -174,7 +174,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +17.6% | +17.3% | +17.6% | +15.1%
+Fund returns | +17.8% | +17.5% | +17.7% | +15.2%
 Category average ( Hybrid Multi Asset Allocation ) | +14.0% | +12.7% | +12.5% | +11.8%
 Rank ( Hybrid Multi Asset Allocation ) | 1 | 1 | -- | --
 [TABLE END]
@@ -203,11 +203,11 @@ If you redeem within two years, returns are taxed as per your Income Tax slab. I
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Quant Multi Asset Allocation Fund Direct Growth | +5.04% | +17.62% | 6,685.48
- | DSP Multi Asset Allocation Fund Direct Growth | +6.99% | +16.63% | 10,837.57
- | Nippon India Multi Asset Allocation Fund Direct Growth | +5.66% | +16.41% | 18,062.37
- | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.84% | +15.35% | 9,294.29
- | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.33% | +12.78% | 82,433.47
+ | Quant Multi Asset Allocation Fund Direct Growth | +5.44% | +17.83% | 6,685.48
+ | DSP Multi Asset Allocation Fund Direct Growth | +7.09% | +16.68% | 10,837.57
+ | Nippon India Multi Asset Allocation Fund Direct Growth | +5.94% | +16.46% | 18,062.37
+ | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +7.04% | +15.42% | 9,294.29
+ | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.53% | +12.83% | 82,433.47
 Compare
 [TABLE END]
 Fund management
@@ -471,7 +471,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Multi Asset Allocation Fund Direct Growth
-Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 03 Dec 2026 is ₹174.65.
+Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 04 Dec 2026 is ₹173.72.
 The Quant Multi Asset Allocation Fund Direct Growth is rated High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 15 days.
 ;
 Investment Objective
