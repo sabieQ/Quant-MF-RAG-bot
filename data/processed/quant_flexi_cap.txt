@@ -157,8 +157,8 @@ Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +12.9% | +14.6% | +19.5% | +18.1%
-Category average ( Equity Flexi Cap ) | +12.8% | +12.2% | +14.7% | +14.3%
-Rank ( Equity Flexi Cap ) | 19 | -- | -- | --
+Category average ( Equity Flexi Cap ) | +11.6% | +12.1% | +14.8% | +14.4%
+Rank ( Equity Flexi Cap ) | 21 | -- | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
