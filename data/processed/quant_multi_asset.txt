@@ -175,7 +175,7 @@ Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +17.3% | +17.4% | +17.6% | +15.1%
-Category average ( Hybrid Multi Asset Allocation ) | +13.0% | +12.8% | +12.6% | +11.8%
+Category average ( Hybrid Multi Asset Allocation ) | +13.1% | +12.8% | +12.6% | +11.8%
 Rank ( Hybrid Multi Asset Allocation ) | 1 | 1 | -- | --
 [TABLE END]
 Understand terms
