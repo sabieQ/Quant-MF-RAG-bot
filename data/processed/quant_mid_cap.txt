@@ -66,11 +66,11 @@ Loan against securities and Personal loan
 +7.30
 %
 3Y annualised
--0.03
+-0.52
 %
 1D
-NAV: 09 Dec '26
-₹244.72
+NAV: 10 Dec '26
+₹243.45
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -90,48 +90,47 @@ Over the past | Total investment | Would've become | Historic returns | Returns
 10 years | ₹6,00,000 | ₹15,91,394 |  | + 165.23 %
 [TABLE END]
 Holdings (
-38
+37
 )
 [TABLE START]
 Name | Sector | Instruments | Assets
-Repo | Unspecified | Repo | 10.22%
-Aurobindo Pharma Ltd | Healthcare | Equity | 10.14%
-Lloyds Metals and Energy Ltd | Materials | Equity | 8.96%
-Tata Communications Ltd | Technology | Equity | 8.79%
-Indus Towers Ltd | Technology | Equity | 6.24%
-IRB Infrastructure Developers Ltd | Industrials | Equity | 5.25%
-LG Electronics India Ltd. | Consumer Discretionary | Equity | 5.02%
-Bharat Heavy Electricals Ltd | Industrials | Equity | 4.81%
-Premier Energies Ltd. | Energy & Utilities | Equity | 4.73%
-Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 4.61%
-Nippon Life India Asset Management Ltd | Financial | Equity | 4.04%
-Zydus Lifesciences Ltd | Healthcare | Equity | 3.44%
-Linde India Ltd | Materials | Equity | 3.25%
-Adani Transmission Ltd | Energy & Utilities | Equity | 3.12%
-Godrej Properties Ltd Futures | Real Estate | Futures | 3.01%
-Glaxosmithkline Pharmaceuticals Ltd | Healthcare | Equity | 2.97%
-Cadila Healthcare Ltd Futures | Healthcare | Futures | 2.67%
-Persistent Systems Ltd | Technology | Equity | 2.42%
-Ipca Laboratories Ltd | Healthcare | Equity | 2.06%
-Cochin Shipyard Ltd. | Industrials | Futures | 1.61%
-Container Corporation Of India Ltd | Industrials | Equity | 1.57%
-PERSISTENT SYSTEMS LTD^ | Technology | Futures | 1.52%
-United Breweries Ltd | Consumer Staples | Equity | 1.17%
-Adani Wilmar Ltd | Consumer Staples | Equity | 1.09%
-Welspun Corp Ltd | Materials | Equity | 0.96%
-Cochin Shipyard Ltd | Industrials | Equity | 0.74%
-TORRENT PHARMACEUTICALS LTD^ | Healthcare | Futures | 0.69%
-SONA BLW PRECISION FORGINGS LTD^ | Consumer Discretionary | Futures | 0.61%
-IDBI Bank Ltd | Financial | Equity | 0.53%
-91 DTB  (24-DEC-2026) | Financial | Treasury Bills | 0.53%
-91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 0.47%
-Godrej Properties Ltd | Real Estate | Equity | 0.43%
-GOVERNMENT OF INDIA 37846 091 DAYS TBILL 19NV26 FV RS 100 | Financial | Treasury Bills | 0.40%
-91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.40%
-91 DTB  (17-DEC-2026) | Financial | Treasury Bills | 0.40%
-91 DAY T-BILL 28.01.27 | Financial | Treasury Bills | 0.37%
-GOVERNMENT OF INDIA 37861 091 DAYS TBILL 27NV26 FV RS 100 | Financial | Treasury Bills | 0.33%
-Net Payables | Unspecified | Net Payables | -9.57%
+Repo | Unspecified | Repo | 10.56%
+Aurobindo Pharma Ltd | Healthcare | Equity | 9.90%
+Tata Communications Ltd | Technology | Equity | 8.95%
+Lloyds Metals and Energy Ltd | Materials | Equity | 7.33%
+Indus Towers Ltd | Technology | Equity | 6.10%
+Reliance Industries Ltd Futures | Energy & Utilities | Futures | 5.87%
+IRB Infrastructure Developers Ltd | Industrials | Equity | 5.57%
+Bharat Heavy Electricals Ltd | Industrials | Equity | 5.25%
+LG Electronics India Ltd. | Consumer Discretionary | Equity | 5.19%
+Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 4.64%
+Premier Energies Ltd. | Energy & Utilities | Equity | 4.40%
+Nippon Life India Asset Management Ltd | Financial | Equity | 4.31%
+Linde India Ltd | Materials | Equity | 3.82%
+Godrej Properties Ltd Futures | Real Estate | Futures | 3.61%
+Glaxosmithkline Pharmaceuticals Ltd | Healthcare | Equity | 3.28%
+Zydus Lifesciences Ltd | Healthcare | Equity | 3.17%
+Adani Transmission Ltd | Energy & Utilities | Equity | 3.00%
+Glenmark Pharmaceuticals Limited | Healthcare | Futures | 2.08%
+Welspun Corp Ltd | Industrials | Equity | 1.84%
+Divi's Laboratories Ltd | Healthcare | Equity | 1.59%
+Container Corporation Of India Ltd | Industrials | Equity | 1.56%
+Lupin Limited | Healthcare | Futures | 1.48%
+Mahanadi Coalfields Ltd. | Materials | Equity | 1.45%
+United Breweries Ltd | Consumer Staples | Equity | 1.25%
+Adani Wilmar Ltd | Consumer Staples | Equity | 1.10%
+91 DTB  (24-DEC-2026) | Financial | Treasury Bills | 0.52%
+Godrej Properties Ltd | Real Estate | Equity | 0.52%
+IDBI Bank Ltd | Financial | Equity | 0.50%
+91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 0.46%
+"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Treasury Bills | 0.45%
+91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.39%
+91 DTB  (17-DEC-2026) | Financial | Treasury Bills | 0.39%
+91 Days Treasury Bill 25-Feb-2027 | Financial | Treasury Bills | 0.39%
+Ipca Laboratories Ltd | Healthcare | Equity | 0.37%
+91 DAY T-BILL 28.01.27 | Financial | Treasury Bills | 0.36%
+Cadila Healthcare Ltd Futures | Healthcare | Futures | 0.11%
+Net Payables | Unspecified | Net Payables | -11.76%
 [TABLE END]
 Minimum investments
 Min. for 1st investment
@@ -177,11 +176,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Mid Cap Fund Direct Growth | +17.52% | +23.42% | 18,844.76
- | HSBC Midcap Fund Direct Growth | +22.62% | +20.49% | 16,771.54
- | WhiteOak Capital Mid Cap Fund Direct Growth | +14.26% | +19.10% | 7,785.51
- | Edelweiss Mid Cap Direct Plan Growth | +7.32% | +17.33% | 18,724.52
- | Nippon India Growth Mid Cap Fund Direct Growth | +9.37% | +14.60% | 53,832.19
+ | Invesco India Mid Cap Fund Direct Growth | +17.69% | +23.08% | 18,790.41
+ | HSBC Midcap Fund Direct Growth | +23.42% | +20.12% | 18,512.78
+ | WhiteOak Capital Mid Cap Fund Direct Growth | +14.48% | +18.76% | 8,759.60
+ | Edelweiss Mid Cap Direct Plan Growth | +7.43% | +17.04% | 20,753.35
+ | Nippon India Growth Mid Cap Fund Direct Growth | +9.52% | +14.28% | 53,832.19
 Compare
 [TABLE END]
 Fund management
@@ -445,7 +444,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Mid Cap Fund Direct Growth
-Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 09 Dec 2026 is ₹244.72.
+Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 10 Dec 2026 is ₹243.45.
 The Quant Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 0.50% if redeemed within 3 months.
 ;
 Investment Objective
@@ -456,7 +455,7 @@ Scheme Information Document(SID)
 Fund house
 Quant Mutual Fund
 Rank (total assets)
-#34 in India
+#58 in India
 Total AUM
 ₹1,00,750.68 Cr
 Date of Incorporation
@@ -526,7 +525,7 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.2.8
+8.3.0
 Share Market
 Indices
 F&O

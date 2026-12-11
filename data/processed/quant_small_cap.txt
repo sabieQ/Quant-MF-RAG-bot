@@ -63,14 +63,14 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+12.97
++12.79
 %
 3Y annualised
-+0.23
+-0.45
 %
 1D
-NAV: 09 Dec '26
-₹312.43
+NAV: 10 Dec '26
+₹311.01
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -84,131 +84,131 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹65,058 |  | + 8.43 %
-3 years | ₹1,80,000 | ₹2,03,361 |  | + 12.98 %
-5 years | ₹3,00,000 | ₹4,49,294 |  | + 49.76 %
-10 years | ₹6,00,000 | ₹21,88,702 |  | + 264.78 %
+1 year | ₹60,000 | ₹64,748 |  | + 7.91 %
+3 years | ₹1,80,000 | ₹2,02,422 |  | + 12.46 %
+5 years | ₹3,00,000 | ₹4,47,054 |  | + 49.02 %
+10 years | ₹6,00,000 | ₹21,77,037 |  | + 262.84 %
 [TABLE END]
 Holdings (
 115
 )
 [TABLE START]
 Name | Sector | Instruments | Assets
-Repo | Unspecified | Repo | 9.35%
-HFCL Ltd | Technology | Equity | 6.54%
-RBL Bank Ltd | Financial | Equity | 4.38%
-Adani Enterprises Ltd | Materials | Equity | 4.08%
-Adani Power Ltd | Energy & Utilities | Equity | 3.58%
-Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 3.51%
-Anand Rathi Wealth Ltd | Financial | Equity | 3.16%
-Jio Platforms Ltd | Technology | Equity | 3.05%
-Aegis Logistics Ltd | Energy & Utilities | Equity | 2.93%
-Adani Green Energy Ltd | Energy & Utilities | Equity | 2.79%
-Sun TV Network Ltd | Consumer Discretionary | Equity | 2.63%
+Aegis Logistics Ltd | Energy & Utilities | Equity | 5.31%
+HFCL Ltd | Technology | Equity | 4.90%
+RBL Bank Ltd | Financial | Equity | 4.71%
+Nippon India Silver ETF - Growth | Unspecified | Mutual Fund | 4.52%
+Adani Enterprises Ltd | Materials | Equity | 4.00%
+Adani Power Ltd | Energy & Utilities | Equity | 3.66%
+Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 3.47%
+Anand Rathi Wealth Ltd | Financial | Equity | 3.28%
+Jio Platforms Ltd | Technology | Equity | 2.87%
+Sun TV Network Ltd | Consumer Discretionary | Equity | 2.67%
+Adani Green Energy Ltd | Energy & Utilities | Equity | 2.63%
 DEWAN HOUSING FINANCE CORP. LTD. EQ | Financial | Equity | 2.60%
-Welspun Corp Ltd | Materials | Equity | 2.50%
-Manappuram Finance Ltd | Financial | Equity | 2.31%
-Capri Global Capital Ltd | Financial | Equity | 2.26%
-Aster DM Healthcare Ltd | Healthcare | Equity | 2.15%
-Arvind Ltd | Consumer Discretionary | Equity | 2.15%
-Poly Medicure Ltd | Healthcare | Equity | 1.87%
-Pfizer Ltd | Healthcare | Equity | 1.77%
-Indegene Ltd. | Healthcare | Equity | 1.58%
-The Karnataka Bank Ltd | Financial | Equity | 1.54%
-Welspun India Ltd | Consumer Discretionary | Equity | 1.45%
-Net Current Assets | Unspecified | Net Current Assets | 1.43%
-Usha Martin Ltd | Materials | Equity | 1.41%
-Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 1.32%
-Strides Pharma Science Ltd | Healthcare | Equity | 1.24%
-Zydus Wellness Ltd | Consumer Staples | Equity | 1.23%
-Welspun Enterprises Ltd | Industrials | Equity | 1.23%
-Samvardhana Motherson International Ltd | Consumer Discretionary | Equity | 1.23%
-Bikaji Foods International Ltd | Consumer Staples | Equity | 1.16%
-HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/- | Technology | Equity | 1.13%
-EPL Ltd | Materials | Equity | 1.01%
-Bayer CropScience Ltd | Materials | Equity | 1.00%
-Glenmark Life Sciences Ltd | Healthcare | Equity | 0.93%
-Orchid Pharma Ltd | Healthcare | Equity | 0.86%
-Aditya Birla Lifestyle Brands Ltd | Consumer Discretionary | Equity | 0.83%
-Black Box Ltd | Technology | Equity | 0.75%
+Welspun Corp Ltd | Industrials | Equity | 2.38%
+Aster DM Healthcare Ltd | Healthcare | Equity | 2.31%
+Arvind Ltd | Consumer Discretionary | Equity | 2.18%
+Capri Global Capital Ltd | Financial | Equity | 2.11%
+Manappuram Finance Ltd | Financial | Equity | 2.03%
+Poly Medicure Ltd | Healthcare | Equity | 1.96%
+Welspun India Ltd | Consumer Discretionary | Equity | 1.82%
+Indegene Ltd. | Healthcare | Equity | 1.75%
+Pfizer Ltd | Healthcare | Equity | 1.74%
+The Karnataka Bank Ltd | Financial | Equity | 1.60%
+Quant Silver ETF-Growth | Unspecified | Mutual Fund | 1.41%
+Usha Martin Ltd | Materials | Equity | 1.37%
+Welspun Enterprises Ltd | Industrials | Equity | 1.36%
+Repo | Unspecified | Repo | 1.35%
+Bikaji Foods International Ltd | Consumer Staples | Equity | 1.31%
+Samvardhana Motherson International Ltd | Consumer Discretionary | Equity | 1.30%
+Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 1.29%
+Zydus Wellness Ltd | Consumer Staples | Equity | 1.16%
+Strides Pharma Science Ltd | Healthcare | Equity | 1.09%
+Divi's Laboratories Ltd. | Healthcare | Futures | 1.05%
+EPL Ltd | Materials | Equity | 1.04%
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/- | Technology | Equity | 1.04%
+Bayer CropScience Ltd | Materials | Equity | 0.99%
+Orchid Pharma Ltd | Healthcare | Equity | 0.94%
+Aditya Birla Lifestyle Brands Ltd | Consumer Discretionary | Equity | 0.90%
+Black Box Ltd | Technology | Equity | 0.89%
+Marathon Nextgen Realty Ltd | Real Estate | Equity | 0.85%
 Just Dial Ltd | Technology | Equity | 0.75%
-Marathon Nextgen Realty Ltd | Real Estate | Equity | 0.74%
-Keystone Realtors Ltd | Real Estate | Equity | 0.62%
-NCC Ltd | Industrials | Equity | 0.59%
-Gujarat Themis Biosyn Ltd | Healthcare | Equity | 0.58%
+Keystone Realtors Ltd | Real Estate | Equity | 0.71%
+NCC Ltd | Industrials | Equity | 0.63%
+LIC Housing Finance Ltd | Financial | Equity | 0.57%
+Nitin Spinners Ltd | Consumer Discretionary | Equity | 0.56%
 JM Financial Ltd | Financial | Equity | 0.53%
-Nitin Spinners Ltd | Consumer Discretionary | Equity | 0.53%
-LIC Housing Finance Ltd | Financial | Equity | 0.50%
-Zinka Logistics Solutions Ltd. | Industrials | Equity | 0.48%
-TVS Srichakra Ltd | Consumer Discretionary | Equity | 0.46%
-Aurobindo Pharma Ltd | Healthcare | Equity | 0.44%
-Lloyds Metals and Energy Ltd | Materials | Equity | 0.42%
-IRB Infrastructure Developers Ltd | Industrials | Equity | 0.42%
-Apollo Tyres Ltd | Consumer Discretionary | Equity | 0.41%
-AFCONS INFRASTRUCTURE LIMITED EQ | Industrials | Equity | 0.40%
-Ethos Ltd | Consumer Discretionary | Equity | 0.40%
-Gabriel India Ltd | Consumer Discretionary | Equity | 0.36%
-Juniper Hotels Ltd. | Consumer Discretionary | Equity | 0.35%
-NBCC India Ltd | Industrials | Equity | 0.34%
-Redington Ltd | Technology | Equity | 0.31%
+IRB Infrastructure Developers Ltd | Industrials | Equity | 0.52%
+Gujarat Themis Biosyn Ltd | Healthcare | Equity | 0.51%
+Angel One Ltd | Financial | Equity | 0.50%
+TVS Srichakra Ltd | Consumer Discretionary | Equity | 0.50%
+Aurobindo Pharma Ltd | Healthcare | Equity | 0.47%
+Sansera Engineering Ltd | Consumer Discretionary | Equity | 0.45%
+ITC Ltd | Consumer Staples | Equity | 0.44%
+Zinka Logistics Solutions Ltd. | Industrials | Equity | 0.44%
+Graphite India Ltd | Industrials | Equity | 0.41%
+AFCONS INFRASTRUCTURE LIMITED EQ | Industrials | Equity | 0.41%
+Gabriel India Ltd | Consumer Discretionary | Equity | 0.37%
+Glenmark Life Sciences Ltd | Healthcare | Equity | 0.36%
+NBCC India Ltd | Industrials | Equity | 0.35%
+Lloyds Metals and Energy Ltd | Materials | Equity | 0.34%
+Zetwerk Manufacturing Businesses Ltd. | Industrials | Equity | 0.34%
+Juniper Hotels Ltd. | Consumer Discretionary | Equity | 0.33%
+Emami Ltd | Consumer Staples | Equity | 0.32%
 Apeejay Surrendra Park Hotels Ltd. | Consumer Discretionary | Equity | 0.31%
+Ethos Ltd | Consumer Discretionary | Equity | 0.30%
+Redington Ltd | Technology | Equity | 0.30%
+Max Estates Ltd | Real Estate | Equity | 0.29%
 Sonata Software Ltd | Technology | Equity | 0.28%
-Indoco Remedies Ltd | Healthcare | Equity | 0.26%
-Gujarat State Fertilizers & Chemicals Ltd | Materials | Equity | 0.26%
-KPIT Technologies Ltd | Technology | Equity | 0.25%
-KPR Mills Ltd | Consumer Discretionary | Equity | 0.23%
-Info Edge (India) Ltd | Technology | Equity | 0.23%
-Aditya Birla Fashion and Retail Ltd | Consumer Discretionary | Equity | 0.21%
-Castrol India Ltd | Materials | Equity | 0.20%
-SP Apparels Ltd | Consumer Discretionary | Equity | 0.19%
-Maharashtra Seamless Ltd | Industrials | Equity | 0.19%
-Emami Ltd | Consumer Staples | Equity | 0.17%
-Zetwerk Manufacturing Businesses Ltd. | Industrials | Equity | 0.16%
-Bata India Ltd | Consumer Discretionary | Equity | 0.16%
+Indoco Remedies Ltd | Healthcare | Equity | 0.27%
+Gujarat State Fertilizers & Chemicals Ltd | Materials | Equity | 0.25%
+KPR Mills Ltd | Consumer Discretionary | Equity | 0.24%
+KPIT Technologies Ltd | Technology | Equity | 0.23%
+SP Apparels Ltd | Consumer Discretionary | Equity | 0.22%
+Info Edge (India) Ltd | Technology | Equity | 0.22%
+Aditya Birla Fashion and Retail Ltd | Consumer Discretionary | Equity | 0.20%
+Castrol India Ltd | Materials | Equity | 0.19%
 Sumitomo Chemical India Ltd | Materials | Equity | 0.16%
-91 DTB  (24-DEC-2026) | Financial | Treasury Bills | 0.15%
-91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.14%
-Bandhan Bank Ltd | Financial | Equity | 0.14%
-Bharti Airtel Ltd | Technology | Equity | 0.14%
+Bata India Ltd | Consumer Discretionary | Equity | 0.15%
+Bharti Airtel Ltd | Technology | Equity | 0.15%
+Tata Consultancy Services Ltd | Technology | Equity | 0.14%
+91 DTB  (24-DEC-2026) | Financial | Treasury Bills | 0.14%
 Prime Securities Ltd | Financial | Equity | 0.14%
-GOVERNMENT OF INDIA 37846 091 DAYS TBILL 19NV26 FV RS 100 | Financial | Treasury Bills | 0.13%
-Max Estates Ltd | Real Estate | Equity | 0.13%
-Triveni Turbine Ltd | Industrials | Equity | 0.13%
-GOVERNMENT OF INDIA 37861 091 DAYS TBILL 27NV26 FV RS 100 | Financial | Treasury Bills | 0.12%
+Aequs Ltd. | Technology | Equity | 0.14%
+91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.14%
 Indiabulls Real Estate Ltd | Real Estate | Equity | 0.12%
-Ravindra Energy Ltd | Energy & Utilities | Equity | 0.11%
-91 DTB  (17-DEC-2026) | Financial | Treasury Bills | 0.11%
-Orissa Minerals Development Company Ltd | Materials | Equity | 0.10%
+91 Days Treasury Bill 25-Feb-2027 | Financial | Treasury Bills | 0.11%
+Ravindra Energy Ltd | Energy & Utilities | Equity | 0.10%
 Oriental Hotels Ltd | Consumer Discretionary | Equity | 0.10%
-Graphite India Ltd | Industrials | Equity | 0.09%
-91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 0.08%
-Capacite Infraprojects Ltd | Industrials | Equity | 0.08%
-Sula Vineyards Ltd | Consumer Staples | Equity | 0.08%
-Aequs Ltd. | Technology | Equity | 0.08%
+91 DTB  (17-DEC-2026) | Financial | Treasury Bills | 0.10%
+Orissa Minerals Development Company Ltd | Materials | Equity | 0.10%
+Capacite Infraprojects Ltd | Industrials | Equity | 0.09%
+Texmaco Infrastructure & Holdings Ltd | Real Estate | Equity | 0.09%
 Bharat Heavy Electricals Ltd | Industrials | Equity | 0.08%
 Intellect Design Arena Ltd | Technology | Equity | 0.08%
+91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 0.08%
+Sula Vineyards Ltd | Consumer Staples | Equity | 0.07%
 Rishabh Instruments Ltd. | Industrials | Equity | 0.07%
-Newgen Software Technologies Ltd | Technology | Equity | 0.07%
 Sudarshan Chemical Industries Ltd | Materials | Equity | 0.06%
+Newgen Software Technologies Ltd | Technology | Equity | 0.06%
 Sanofi India Ltd | Healthcare | Equity | 0.06%
-Mahindra Holidays & Resorts India Ltd | Consumer Discretionary | Equity | 0.05%
-Digitide Solutions Ltd | Industrials | Equity | 0.05%
+Mahindra Holidays & Resorts India Ltd | Consumer Discretionary | Equity | 0.06%
+Sai Silks (Kalamandir) Ltd. | Consumer Discretionary | Equity | 0.06%
+"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Treasury Bills | 0.05%
 PTC India Ltd | Energy & Utilities | Equity | 0.05%
-Sudeep Pharma Ltd. | Healthcare | Equity | 0.05%
-Sai Silks (Kalamandir) Ltd. | Consumer Discretionary | Equity | 0.04%
+SFC Environmental Technologies Ltd. | Industrials | Equity | 0.04%
 Vishnu Prakash R Punglia Ltd. | Industrials | Equity | 0.04%
+Safari Industries (India) Ltd | Consumer Discretionary | Equity | 0.03%
 Gillette India Ltd | Consumer Staples | Equity | 0.03%
 Best Agrolife Ltd | Materials | Equity | 0.03%
-Punjab Alkalies & Chemicals Ltd | Materials | Equity | 0.03%
-Mangalore Refinery & Petrochemicals Ltd | Energy & Utilities | Equity | 0.03%
-Safari Industries (India) Ltd | Consumer Discretionary | Equity | 0.03%
-Prabha Energy Ltd | Energy & Utilities | Equity | 0.03%
+Digitide Solutions Ltd | Industrials | Equity | 0.03%
+Punjab Alkalies & Chemicals Ltd | Materials | Equity | 0.02%
+Prabha Energy Ltd | Energy & Utilities | Equity | 0.02%
 Kalyani Steels Ltd | Materials | Equity | 0.01%
-Caliber Mining and Logistics Ltd. | Materials | Equity | 0.01%
 Om Infra Ltd | Industrials | Equity | 0.00%
-KPIT TECHNOLOGIES LTD^ | Technology | Futures | -0.01%
-BANDHAN BANK LTD^ | Financial | Futures | -0.14%
-Anand Rathi Wealth Ltd. | Financial | Futures | -0.74%
+Net Payables | Unspecified | Net Payables | -0.20%
+Anand Rathi Wealth Ltd. | Financial | Futures | -0.77%
 [TABLE END]
 Minimum investments
 Min. for 1st investment
@@ -225,9 +225,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.0% | +17.7% | +20.3% | +17.2%
+Fund returns | +12.8% | +17.0% | +20.3% | +17.2%
 Category average ( Equity Small Cap ) | +12.6% | +15.7% | +18.5% | +20.0%
-Rank ( Equity Small Cap ) | 15 | 5 | -- | --
+Rank ( Equity Small Cap ) | 15 | 7 | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -252,11 +252,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Small Cap Fund Direct Growth | +27.27% | +21.47% | 19,339.55
- | ITI Small Cap Fund Direct Growth | +27.95% | +20.39% | 3,597.03
- | Bandhan Small Cap Fund Direct Growth | +13.68% | +19.85% | 38,707.51
- | Quant Small Cap Fund Direct Plan Growth | +14.62% | +12.97% | 35,265.52
- | Nippon India Small Cap Fund Direct Growth | +12.51% | +12.09% | 82,507.19
+ | Invesco India Small Cap Fund Direct Growth | +27.90% | +21.24% | 19,297.84
+ | ITI Small Cap Fund Direct Growth | +28.01% | +20.02% | 3,936.31
+ | Bandhan Small Cap Fund Direct Growth | +13.44% | +19.60% | 38,707.51
+ | Quant Small Cap Fund Direct Plan Growth | +14.26% | +12.79% | 35,265.52
+ | Nippon India Small Cap Fund Direct Growth | +12.36% | +11.88% | 82,507.19
 Compare
 [TABLE END]
 Fund management
@@ -520,7 +520,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Small Cap Fund Direct Plan Growth
-Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 09 Dec 2026 is ₹312.43.
+Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 10 Dec 2026 is ₹311.01.
 The Quant Small Cap Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year
 ;
 Investment Objective
@@ -531,7 +531,7 @@ Scheme Information Document(SID)
 Fund house
 Quant Mutual Fund
 Rank (total assets)
-#34 in India
+#58 in India
 Total AUM
 ₹1,00,750.68 Cr
 Date of Incorporation
@@ -601,7 +601,7 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.2.8
+8.3.0
 Share Market
 Indices
 F&O
