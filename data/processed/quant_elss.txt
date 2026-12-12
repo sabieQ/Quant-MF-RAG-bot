@@ -63,18 +63,18 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+11.79
++11.72
 %
 3Y annualised
--0.31
++0.54
 %
 1D
-NAV: 10 Dec '26
-₹468.34
+NAV: 11 Dec '26
+₹470.86
 Min. for SIP
 ₹500
 Fund size (AUM)
-₹12,782.76 Cr
+₹13,628.12 Cr
 Expense ratio
 1.26%
 Rating
@@ -84,52 +84,55 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹64,545 |  | + 7.58 %
-3 years | ₹1,80,000 | ₹2,03,988 |  | + 13.33 %
-5 years | ₹3,00,000 | ₹4,20,345 |  | + 40.12 %
-10 years | ₹6,00,000 | ₹17,89,472 |  | + 198.25 %
+1 year | ₹60,000 | ₹64,633 |  | + 7.72 %
+3 years | ₹1,80,000 | ₹2,04,359 |  | + 13.53 %
+5 years | ₹3,00,000 | ₹4,21,050 |  | + 40.35 %
+10 years | ₹6,00,000 | ₹17,91,383 |  | + 198.56 %
 [TABLE END]
 Holdings (
-36
+39
 )
 [TABLE START]
 Name | Sector | Instruments | Assets
-Samvardhana Motherson International Ltd | Consumer Discretionary | Equity | 9.21%
-Aurobindo Pharma Ltd | Healthcare | Equity | 8.75%
-Adani Power Ltd | Energy & Utilities | Equity | 8.63%
-ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 7.03%
-Repo | Unspecified | Repo | 6.43%
-Divi's Laboratories Ltd | Healthcare | Equity | 5.53%
-Bharti Airtel Ltd | Technology | Equity | 5.22%
-Adani Green Energy Ltd | Energy & Utilities | Equity | 4.98%
-LG Electronics India Ltd. | Consumer Discretionary | Equity | 4.83%
-Tata Power Company Ltd | Energy & Utilities | Equity | 4.32%
-Adani Transmission Ltd | Energy & Utilities | Equity | 4.14%
-Bharat Heavy Electricals Ltd | Industrials | Equity | 3.57%
-Premier Energies Ltd. | Energy & Utilities | Equity | 3.57%
-Indus Towers Ltd | Technology | Equity | 3.09%
-Glenmark Pharmaceuticals Ltd | Healthcare | Equity | 2.73%
-ITC Ltd | Consumer Staples | Equity | 2.66%
-Adani Enterprises Ltd | Materials | Equity | 2.59%
-Capri Global Capital Ltd | Financial | Equity | 2.28%
-Zydus Lifesciences Ltd | Healthcare | Equity | 2.18%
-Nippon Life India Asset Management Ltd | Financial | Equity | 1.74%
-Reliance Naval and Engineering Ltd | Industrials | Equity | 1.35%
-Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 1.00%
-Lloyds Metals and Energy Ltd | Materials | Equity | 0.94%
-Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 0.58%
-LTIMindtree Ltd | Technology | Equity | 0.56%
-Welspun India Ltd | Consumer Discretionary | Equity | 0.56%
-Glaxosmithkline Pharmaceuticals Ltd | Healthcare | Equity | 0.34%
-Life Insurance Corporation of India | Financial | Equity | 0.34%
-Krystal Integrated Services Ltd. | Industrials | Equity | 0.23%
-Juniper Hotels Ltd. | Consumer Discretionary | Equity | 0.21%
-Indiabulls Real Estate Ltd | Real Estate | Equity | 0.20%
-AFCONS INFRASTRUCTURE LIMITED EQ | Industrials | Equity | 0.20%
+Samvardhana Motherson International Ltd | Consumer Discretionary | Equity | 9.54%
+Aurobindo Pharma Ltd | Healthcare | Equity | 9.07%
+Adani Power Ltd | Energy & Utilities | Equity | 8.62%
+Divi's Laboratories Ltd | Healthcare | Equity | 7.61%
+ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 7.12%
+Bharti Airtel Ltd | Technology | Equity | 5.32%
+LG Electronics India Ltd. | Consumer Discretionary | Equity | 4.80%
+Adani Green Energy Ltd | Energy & Utilities | Equity | 4.59%
+ITC Ltd | Consumer Staples | Equity | 4.13%
+Adani Transmission Ltd | Energy & Utilities | Equity | 3.82%
+Bharat Heavy Electricals Ltd | Industrials | Equity | 3.75%
+Aegis Logistics Ltd | Energy & Utilities | Equity | 3.35%
+Premier Energies Ltd. | Energy & Utilities | Equity | 3.19%
+Glenmark Pharmaceuticals Ltd | Healthcare | Equity | 3.09%
+Indus Towers Ltd | Technology | Equity | 2.90%
+Tata Consultancy Services Ltd | Technology | Equity | 2.57%
+Adani Enterprises Ltd | Materials | Equity | 2.49%
+Capri Global Capital Ltd | Financial | Equity | 2.08%
+Zydus Lifesciences Ltd | Healthcare | Equity | 1.94%
+Nippon Life India Asset Management Ltd | Financial | Equity | 1.79%
+Reliance Naval and Engineering Ltd | Industrials | Equity | 1.33%
+Reliance Industries Ltd | Energy & Utilities | Equity | 1.02%
+Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 0.97%
+Lloyds Metals and Energy Ltd | Materials | Equity | 0.74%
+Welspun India Ltd | Consumer Discretionary | Equity | 0.68%
+Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 0.55%
+LTIMindtree Ltd | Technology | Equity | 0.55%
+Bajaj Finance Ltd | Financial | Equity | 0.54%
+Repo | Unspecified | Repo | 0.50%
+Glaxosmithkline Pharmaceuticals Ltd | Healthcare | Equity | 0.36%
+Jio Financial Services Limited | Financial | Equity | 0.28%
+Krystal Integrated Services Ltd. | Industrials | Equity | 0.24%
+Indiabulls Real Estate Ltd | Real Estate | Equity | 0.19%
+AFCONS INFRASTRUCTURE LIMITED EQ | Industrials | Equity | 0.19%
+Juniper Hotels Ltd. | Consumer Discretionary | Equity | 0.19%
 Quant Nifty 50 Index Fund Direct-Growth | Unspecified | Mutual Fund | 0.01%
 Quant Nifty 100 Index Fund Direct-Growth | Unspecified | Mutual Fund | 0.01%
 Quant Nifty Midcap 150 Index Fund Direct-Growth | Unspecified | Mutual Fund | 0.01%
-Net Payables | Unspecified | Net Payables | -0.00%
+Net Payables | Unspecified | Net Payables | -0.15%
 [TABLE END]
 Minimum investments
 Min. for 1st investment
@@ -146,9 +149,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +11.8% | +14.3% | +20.5% | +19.5%
+Fund returns | +11.7% | +13.9% | +20.5% | +19.5%
 Category average ( Equity ELSS ) | +11.1% | +12.1% | +14.8% | +17.3%
-Rank ( Equity ELSS ) | 15 | 4 | 1 | --
+Rank ( Equity ELSS ) | 13 | 4 | 1 | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -431,7 +434,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant ELSS Tax Saver Fund Direct Growth
-Quant ELSS Tax Saver Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant ELSS Tax Saver Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 10 Dec 2026 is ₹468.34.
+Quant ELSS Tax Saver Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant ELSS Tax Saver Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 11 Dec 2026 is ₹470.86.
 The Quant ELSS Tax Saver Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ;
 Investment Objective
@@ -444,7 +447,7 @@ Quant Mutual Fund
 Rank (total assets)
 #58 in India
 Total AUM
-₹1,00,750.68 Cr
+₹1,05,799.81 Cr
 Date of Incorporation
 15 Apr 1996
 Phone

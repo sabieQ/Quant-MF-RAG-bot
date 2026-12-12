@@ -63,20 +63,20 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+12.79
++12.40
 %
 3Y annualised
--0.45
+-0.56
 %
 1D
-NAV: 10 Dec '26
-₹311.01
+NAV: 11 Dec '26
+₹309.28
 Min. for SIP
 ₹1,000
 Fund size (AUM)
 ₹35,265.52 Cr
 Expense ratio
-0.91%
+0.92%
 Rating
 4
 Return calculator
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹64,748 |  | + 7.91 %
-3 years | ₹1,80,000 | ₹2,02,422 |  | + 12.46 %
-5 years | ₹3,00,000 | ₹4,47,054 |  | + 49.02 %
-10 years | ₹6,00,000 | ₹21,77,037 |  | + 262.84 %
+1 year | ₹60,000 | ₹64,379 |  | + 7.30 %
+3 years | ₹1,80,000 | ₹2,01,261 |  | + 11.81 %
+5 years | ₹3,00,000 | ₹4,44,400 |  | + 48.13 %
+10 years | ₹6,00,000 | ₹21,63,121 |  | + 260.52 %
 [TABLE END]
 Holdings (
 115
@@ -225,7 +225,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +12.8% | +17.0% | +20.3% | +17.2%
+Fund returns | +12.4% | +16.9% | +20.2% | +17.1%
 Category average ( Equity Small Cap ) | +12.6% | +15.7% | +18.5% | +20.0%
 Rank ( Equity Small Cap ) | 15 | 7 | -- | --
 [TABLE END]
@@ -252,11 +252,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Small Cap Fund Direct Growth | +27.90% | +21.24% | 19,297.84
- | ITI Small Cap Fund Direct Growth | +28.01% | +20.02% | 3,936.31
- | Bandhan Small Cap Fund Direct Growth | +13.44% | +19.60% | 38,707.51
- | Quant Small Cap Fund Direct Plan Growth | +14.26% | +12.79% | 35,265.52
- | Nippon India Small Cap Fund Direct Growth | +12.36% | +11.88% | 82,507.19
+ | Invesco India Small Cap Fund Direct Growth | +27.71% | +21.46% | 19,297.84
+ | ITI Small Cap Fund Direct Growth | +27.19% | +19.52% | 3,936.31
+ | Bandhan Small Cap Fund Direct Growth | +13.24% | +19.32% | 38,707.51
+ | Quant Small Cap Fund Direct Plan Growth | +12.87% | +12.40% | 35,265.52
+ | Nippon India Small Cap Fund Direct Growth | +11.91% | +11.57% | 82,507.19
 Compare
 [TABLE END]
 Fund management
@@ -520,7 +520,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Small Cap Fund Direct Plan Growth
-Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,00,751 Cr and the Latest NAV as of 10 Dec 2026 is ₹311.01.
+Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 11 Dec 2026 is ₹309.28.
 The Quant Small Cap Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year
 ;
 Investment Objective
@@ -533,7 +533,7 @@ Quant Mutual Fund
 Rank (total assets)
 #58 in India
 Total AUM
-₹1,00,750.68 Cr
+₹1,05,799.81 Cr
 Date of Incorporation
 15 Apr 1996
 Phone
