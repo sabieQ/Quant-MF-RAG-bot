@@ -226,7 +226,7 @@ Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +12.4% | +16.9% | +20.2% | +17.1%
-Category average ( Equity Small Cap ) | +12.6% | +15.7% | +18.5% | +20.0%
+Category average ( Equity Small Cap ) | +12.7% | +15.3% | +18.4% | +20.0%
 Rank ( Equity Small Cap ) | 15 | 7 | -- | --
 [TABLE END]
 Understand terms
