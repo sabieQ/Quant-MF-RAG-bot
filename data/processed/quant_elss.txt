@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+11.16
++11.12
 %
 3Y annualised
--0.13
++0.44
 %
 1D
 NAV: 15 Dec '26
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹64,472 |  | + 7.45 %
-3 years | ₹1,80,000 | ₹2,03,959 |  | + 13.31 %
-5 years | ₹3,00,000 | ₹4,20,043 |  | + 40.01 %
-10 years | ₹6,00,000 | ₹17,86,609 |  | + 197.77 %
+1 year | ₹60,000 | ₹64,714 |  | + 7.86 %
+3 years | ₹1,80,000 | ₹2,04,787 |  | + 13.77 %
+5 years | ₹3,00,000 | ₹4,21,655 |  | + 40.55 %
+10 years | ₹6,00,000 | ₹17,93,297 |  | + 198.88 %
 [TABLE END]
 Holdings (
 39
@@ -149,9 +149,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +11.2% | +14.2% | +20.8% | +19.5%
+Fund returns | +11.1% | +14.5% | +20.8% | +19.6%
 Category average ( Equity ELSS ) | +10.9% | +11.9% | +14.6% | +17.4%
-Rank ( Equity ELSS ) | 19 | 4 | 1 | --
+Rank ( Equity ELSS ) | 11 | 4 | 1 | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -321,6 +321,7 @@ Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
+Quant Money Market Fund Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth

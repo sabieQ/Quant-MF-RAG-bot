@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+11.00
++10.76
 %
 3Y annualised
--0.16
++0.04
 %
 1D
 NAV: 15 Dec '26
@@ -84,8 +84,8 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹62,753 |  | + 4.59 %
-3 years | ₹1,80,000 | ₹1,97,021 |  | + 9.46 %
+1 year | ₹60,000 | ₹62,758 |  | + 4.60 %
+3 years | ₹1,80,000 | ₹1,97,049 |  | + 9.47 %
 5 years | ₹3,00,000 | ₹4,12,856 |  | + 37.62 %
 10 years | ₹6,00,000 | ₹16,47,475 |  | + 174.58 %
 [TABLE END]
@@ -155,9 +155,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +11.0% | +13.9% | +19.5% | +18.0%
+Fund returns | +10.8% | +14.1% | +19.4% | +18.0%
 Category average ( Equity Flexi Cap ) | +11.4% | +11.9% | +14.7% | +14.4%
-Rank ( Equity Flexi Cap ) | 26 | -- | -- | --
+Rank ( Equity Flexi Cap ) | 24 | -- | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -186,11 +186,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | ITI Flexi Cap Fund Direct Growth | +19.70% | +17.24% | 1,884.09
- | Helios Flexi Cap Fund Direct Growth | +11.52% | +16.56% | 10,488.23
- | HDFC Flexi Cap Direct Plan Growth | +8.91% | +15.65% | 1,24,983.04
- | Bank of India Flexi Cap Fund Direct Growth | +14.52% | +14.85% | 3,597.87
- | HSBC Flexi Cap Fund Direct Growth | +11.08% | +14.13% | 6,166.09
+ | ITI Flexi Cap Fund Direct Growth | +19.48% | +16.92% | 1,884.09
+ | Helios Flexi Cap Fund Direct Growth | +11.26% | +16.32% | 10,488.23
+ | HDFC Flexi Cap Direct Plan Growth | +9.27% | +15.35% | 1,24,983.04
+ | Bank of India Flexi Cap Fund Direct Growth | +14.33% | +14.46% | 3,597.87
+ | HSBC Flexi Cap Fund Direct Growth | +11.02% | +13.88% | 6,166.09
 Compare
 [TABLE END]
 Fund management
@@ -341,6 +341,7 @@ Quant Nifty 100 Index Fund Direct Growth
 Quant Silver ETF FoF Direct Growth
 Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
+Quant Money Market Fund Direct Growth
 qsif Equity Long Short Fund Direct Plan Growth
 qsif Hybrid Long Short Fund Direct Plan Growth
 qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
