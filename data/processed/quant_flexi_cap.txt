@@ -63,14 +63,14 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+10.76
++10.41
 %
 3Y annualised
-+0.04
+-0.93
 %
 1D
-NAV: 15 Dec '26
-₹120.07
+NAV: 16 Dec '26
+₹118.95
 Min. for SIP
 ₹250
 Fund size (AUM)
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹62,758 |  | + 4.60 %
-3 years | ₹1,80,000 | ₹1,97,049 |  | + 9.47 %
-5 years | ₹3,00,000 | ₹4,12,856 |  | + 37.62 %
-10 years | ₹6,00,000 | ₹16,47,475 |  | + 174.58 %
+1 year | ₹60,000 | ₹62,204 |  | + 3.67 %
+3 years | ₹1,80,000 | ₹1,95,214 |  | + 8.45 %
+5 years | ₹3,00,000 | ₹4,08,912 |  | + 36.30 %
+10 years | ₹6,00,000 | ₹16,31,746 |  | + 171.96 %
 [TABLE END]
 Holdings (
 45
@@ -155,9 +155,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +10.8% | +14.1% | +19.4% | +18.0%
+Fund returns | +10.4% | +14.1% | +19.4% | +17.9%
 Category average ( Equity Flexi Cap ) | +11.4% | +11.9% | +14.7% | +14.4%
-Rank ( Equity Flexi Cap ) | 24 | -- | -- | --
+Rank ( Equity Flexi Cap ) | 26 | -- | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -186,11 +186,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | ITI Flexi Cap Fund Direct Growth | +19.48% | +16.92% | 1,884.09
- | Helios Flexi Cap Fund Direct Growth | +11.26% | +16.32% | 10,488.23
- | HDFC Flexi Cap Direct Plan Growth | +9.27% | +15.35% | 1,24,983.04
- | Bank of India Flexi Cap Fund Direct Growth | +14.33% | +14.46% | 3,597.87
- | HSBC Flexi Cap Fund Direct Growth | +11.02% | +13.88% | 6,166.09
+ | ITI Flexi Cap Fund Direct Growth | +19.15% | +16.57% | 1,884.09
+ | Helios Flexi Cap Fund Direct Growth | +11.49% | +16.06% | 10,488.23
+ | HDFC Flexi Cap Direct Plan Growth | +9.32% | +15.05% | 1,24,983.04
+ | Bank of India Flexi Cap Fund Direct Growth | +13.47% | +14.13% | 3,597.87
+ | HSBC Flexi Cap Fund Direct Growth | +10.86% | +13.56% | 6,166.09
 Compare
 [TABLE END]
 Fund management
@@ -473,7 +473,7 @@ qsif Active Asset Allocator Long Short Fund Direct Growth
 qsif Sector Rotation Long Short Fund Direct Growth
 About
 Quant Flexi Cap Fund Direct Growth
-Quant Flexi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Flexi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 15 Dec 2026 is ₹120.07.
+Quant Flexi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Flexi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 16 Dec 2026 is ₹118.95.
 The Quant Flexi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹250. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 15 days.
 ;
 Investment Objective
