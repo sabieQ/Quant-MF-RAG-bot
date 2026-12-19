@@ -63,10 +63,10 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+15.38
++15.56
 %
 3Y annualised
--0.80
++0.51
 %
 1D
 NAV: 17 Dec '26
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹58,382 |  | -2.70 %
-3 years | ₹1,80,000 | ₹2,02,280 |  | + 12.38 %
-5 years | ₹3,00,000 | ₹4,32,789 |  | + 44.26 %
-10 years | ₹6,00,000 | ₹17,07,393 |  | + 184.57 %
+1 year | ₹60,000 | ₹58,663 |  | -2.23 %
+3 years | ₹1,80,000 | ₹2,03,247 |  | + 12.91 %
+5 years | ₹3,00,000 | ₹4,34,757 |  | + 44.92 %
+10 years | ₹6,00,000 | ₹17,15,609 |  | + 185.93 %
 [TABLE END]
 Holdings (
 66
@@ -176,7 +176,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.4% | +16.5% | +17.6% | +15.0%
+Fund returns | +15.6% | +16.9% | +17.6% | +15.0%
 Category average ( Hybrid Multi Asset Allocation ) | +13.1% | +12.7% | +12.6% | +11.8%
 Rank ( Hybrid Multi Asset Allocation ) | 2 | 1 | -- | --
 [TABLE END]
@@ -205,11 +205,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | DSP Multi Asset Allocation Fund Direct Growth | +5.81% | +15.60% | 11,537.94
- | Quant Multi Asset Allocation Fund Direct Growth | +2.93% | +15.38% | 6,789.44
- | Nippon India Multi Asset Allocation Fund Direct Growth | +5.57% | +15.15% | 19,157.36
- | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +7.00% | +14.86% | 9,797.37
- | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.51% | +11.81% | 87,207.66
+ | DSP Multi Asset Allocation Fund Direct Growth | +6.38% | +15.76% | 11,537.94
+ | Quant Multi Asset Allocation Fund Direct Growth | +3.42% | +15.56% | 6,789.44
+ | Nippon India Multi Asset Allocation Fund Direct Growth | +5.87% | +15.22% | 19,157.36
+ | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +7.42% | +14.97% | 9,797.37
+ | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.74% | +11.85% | 87,207.66
 Compare
 [TABLE END]
 Fund management
