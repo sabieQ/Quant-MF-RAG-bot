@@ -156,8 +156,8 @@ Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +10.6% | +14.8% | +19.4% | +18.0%
-Category average ( Equity Flexi Cap ) | +11.4% | +11.9% | +14.7% | +14.4%
-Rank ( Equity Flexi Cap ) | 26 | -- | -- | --
+Category average ( Equity Flexi Cap ) | +10.6% | +12.5% | +14.9% | +14.4%
+Rank ( Equity Flexi Cap ) | 31 | -- | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -188,7 +188,7 @@ Compare similar funds
  | Name | 1Y | 3Y | Fund Size(Cr)
  | ITI Flexi Cap Fund Direct Growth | +21.86% | +17.22% | 1,884.09
  | Helios Flexi Cap Fund Direct Growth | +13.87% | +16.42% | 10,488.23
- | HDFC Flexi Cap Direct Plan Growth | +9.75% | +15.11% | 1,24,983.04
+ | HDFC Flexi Cap Direct Plan Growth | +10.09% | +15.31% | 1,24,983.04
  | Bank of India Flexi Cap Fund Direct Growth | +15.34% | +14.44% | 3,597.87
  | HSBC Flexi Cap Fund Direct Growth | +12.54% | +13.97% | 6,166.09
 Compare
