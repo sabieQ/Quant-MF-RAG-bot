@@ -63,20 +63,20 @@ Brokerage and charges on Groww
 Blog
 Credit
 Loan against securities and Personal loan
-+6.35
++6.22
 %
 3Y annualised
--0.35
+-1.42
 %
 1D
-NAV: 18 Dec '26
-₹243.62
+NAV: 21 Dec '26
+₹240.15
 Min. for SIP
 ₹1,000
 Fund size (AUM)
 ₹7,669.78 Cr
 Expense ratio
-1.16%
+1.17%
 Rating
 2
 Return calculator
@@ -84,10 +84,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹61,503 |  | + 2.50 %
-3 years | ₹1,80,000 | ₹1,82,479 |  | + 1.38 %
-5 years | ₹3,00,000 | ₹3,82,529 |  | + 27.51 %
-10 years | ₹6,00,000 | ₹15,77,892 |  | + 162.98 %
+1 year | ₹60,000 | ₹60,695 |  | + 1.16 %
+3 years | ₹1,80,000 | ₹1,79,974 |  | -0.01 %
+5 years | ₹3,00,000 | ₹3,76,932 |  | + 25.64 %
+10 years | ₹6,00,000 | ₹15,53,716 |  | + 158.95 %
 [TABLE END]
 Holdings (
 37
@@ -147,9 +147,9 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +6.3% | +14.5% | +18.4% | +16.0%
+Fund returns | +6.2% | +14.5% | +18.5% | +15.9%
 Category average ( Equity Mid Cap ) | +12.6% | +15.9% | +17.4% | +18.4%
-Rank ( Equity Mid Cap ) | 37 | 20 | -- | --
+Rank ( Equity Mid Cap ) | 35 | 19 | -- | --
 [TABLE END]
 Understand terms
 Expense ratio
@@ -161,13 +161,15 @@ A fee payable to a mutual fund house for exiting a fund (fully or partially) bef
 Stamp duty
 A form of tax payable for the purchase or sale of an asset or security.
 Exit Load
+18 Dec 2026
+Exit load of 1% if redeemed within 3 months.
 08 Aug 2021
 Exit load of 0.50% if redeemed within 3 months.
 01 Jan 2013
 Exit load of 1% if redeemed within 1 year
 Exit load, stamp duty and tax
 Exit load
-Exit load of 0.50% if redeemed within 3 months.
+Exit load of 1% if redeemed within 3 months.
 Stamp duty on investment:
 0.005% (from July 1st, 2020)
 from July 1st 2020
@@ -176,11 +178,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | Invesco India Mid Cap Fund Direct Growth | +19.02% | +23.13% | 18,790.41
- | HSBC Midcap Fund Direct Growth | +24.38% | +20.16% | 18,512.78
- | WhiteOak Capital Mid Cap Fund Direct Growth | +14.75% | +18.04% | 8,759.60
+ | Invesco India Mid Cap Fund Direct Growth | +16.94% | +23.60% | 18,790.41
+ | HSBC Midcap Fund Direct Growth | +20.75% | +20.43% | 18,512.78
+ | WhiteOak Capital Mid Cap Fund Direct Growth | +12.42% | +18.42% | 8,759.60
  | Edelweiss Mid Cap Direct Plan Growth | +7.32% | +16.13% | 20,753.35
- | Nippon India Growth Mid Cap Fund Direct Growth | +9.84% | +13.62% | 53,832.19
+ | Nippon India Growth Mid Cap Fund Direct Growth | +7.26% | +13.69% | 53,832.19
 Compare
 [TABLE END]
 Fund management
@@ -445,8 +447,8 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Mid Cap Fund Direct Growth
-Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 18 Dec 2026 is ₹243.62.
-The Quant Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 0.50% if redeemed within 3 months.
+Quant Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 21 Dec 2026 is ₹240.15.
+The Quant Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 3 months.
 ;
 Investment Objective
 The scheme aims at providing long term capital appreciation and generating income with a diversified portfolio of Mid Cap companies.
