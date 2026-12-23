@@ -50,8 +50,16 @@ Track Funds
 Import funds and track all investments in a single place
 Compare Funds
 More
+Bonds
+Earn fixed interest with regular payouts
+US Stocks
+Invest in US stocks and ETFs from just $1
+Credit
+Loan against securities and Personal loan
 SIP calculator
 Estimate returns on a SIP
+MTF Calculator
+Estimate interest and charges on your MTF positions
 Brokerage calculator
 Estimate charges for your trade/investment
 Margin calculator
@@ -61,16 +69,14 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-Credit
-Loan against securities and Personal loan
-+15.35
++15.54
 %
 3Y annualised
--0.15
+-0.58
 %
 1D
-NAV: 21 Dec '26
-₹170.75
+NAV: 22 Dec '26
+₹169.56
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -84,10 +90,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹58,587 |  | -2.35 %
-3 years | ₹1,80,000 | ₹2,02,905 |  | + 12.72 %
-5 years | ₹3,00,000 | ₹4,33,927 |  | + 44.64 %
-10 years | ₹6,00,000 | ₹17,11,953 |  | + 185.33 %
+1 year | ₹60,000 | ₹58,306 |  | -2.82 %
+3 years | ₹1,80,000 | ₹2,01,657 |  | + 12.03 %
+5 years | ₹3,00,000 | ₹4,31,035 |  | + 43.68 %
+10 years | ₹6,00,000 | ₹17,00,124 |  | + 183.35 %
 [TABLE END]
 Holdings (
 66
@@ -160,6 +166,7 @@ Larsen & Toubro Ltd Futures | Industrials | Futures | -1.60%
 ICICI BANK LTD^ | Financial | Futures | -2.21%
 Aurobindo Pharma Ltd Futures | Healthcare | Futures | -2.37%
 LIFE INSURANCE CORPORATION OF INDIA^ | Financial | Futures | -2.78%
+
 [TABLE END]
 Minimum investments
 Min. for 1st investment
@@ -176,7 +183,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.3% | +16.8% | +17.6% | +15.0%
+Fund returns | +15.5% | +17.1% | +17.5% | +14.9%
 Category average ( Hybrid Multi Asset Allocation ) | +12.5% | +12.8% | +12.8% | +11.8%
 Rank ( Hybrid Multi Asset Allocation ) | 2 | 1 | -- | --
 [TABLE END]
@@ -205,11 +212,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
- | DSP Multi Asset Allocation Fund Direct Growth | +6.42% | +15.90% | 11,537.94
- | Quant Multi Asset Allocation Fund Direct Growth | +3.02% | +15.35% | 6,789.44
- | Nippon India Multi Asset Allocation Fund Direct Growth | +5.93% | +15.30% | 19,157.36
- | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +7.40% | +14.99% | 9,797.37
- | ICICI Prudential Multi Asset Allocation Fund Direct Growth | +0.63% | +11.89% | 87,207.66
+Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +5.69% | +15.86% | 11,537.94
+Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | +2.37% | +15.54% | 6,789.44
+Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +5.01% | +15.35% | 19,157.36
+Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.85% | +14.94% | 9,797.37
+Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -0.44% | +11.92% | 87,207.66
 Compare
 [TABLE END]
 Fund management
@@ -474,7 +481,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Multi Asset Allocation Fund Direct Growth
-Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 21 Dec 2026 is ₹170.75.
+Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 22 Dec 2026 is ₹169.56.
 The Quant Multi Asset Allocation Fund Direct Growth is rated High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 15 days.
 ;
 Investment Objective
@@ -555,10 +562,11 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.3.2
+8.3.4
 Share Market
 Indices
 F&O
+US Stocks
 Mutual Funds
 ETFs
 Funds By Groww
@@ -566,45 +574,18 @@ Calculators
 IPO
 Miscellaneous
 Top Gainers Stocks
-52 Weeks High Stocks
-Tata Motors
-NHPC
-ITC
-Wipro
-BSE
-NTPC
-Top Losers Stocks
 52 Weeks Low Stocks
-IREDA
-State Bank of India
-Adani Power
-CDSL
-Cochin Shipyard
-SJVN
-Most Traded Stocks
+Oversold Stocks
+Top Losers Stocks
 Stocks Market Calender
-Tata Steel
-Tata Power
-Bharat Heavy Electricals
-Indian Oil Corporation
-HUDCO
-SAIL
-Stocks Feed
-Suzlon Energy
-Zomato (Eternal)
-Yes Bank
-Infosys
-NBCC
-IRCTC
-Share Market Live Update
-FII DII Activity
-IRFC
-Bharat Electronics
-HDFC Bank
-Vedanta
-Reliance Power
-Jaiprakash Power Ventures
 Stocks Sectors
+Most Traded Stocks
+Stocks Screener
+Intraday
+Stocks Feed
+Breakout Stocks
+52 Weeks High Stocks
+Overbought Stocks
 NIFTY 50
 NIFTY Midcap 100
 NIFTY 100
@@ -636,135 +617,69 @@ NIFTY Fin Service
 CAC Index
 Nifty Pvt Bank
 NIFTY Bank Options
-SBI Options
-Bajaj Finance Options
-Axis Bank Options
-Hindustan Unilever Options
-NIFTY Bank Futures
-Finnifty Futures
-ITC Futures
-ICICI Bank Futures
-Biocon Futures
-Indusind Bank Futures
+Finnifty Options
 Crude Oil Mini Future Price
 Gold Petal Future Price
 Silver Micro Future Price
 Nickel Future Price
 Natural Gas Mini MCX Option Chain
 Copper MCX Option Chain
-NIFTY 50 Options
-HDFC Bank Options
-Wipro  Options
-DLF Options
-REC  Options
-Yes Bank Futures
-Zomato Futures
-Ashok Leyland Futures
-HDFC Bank Futures
-UPL Futures
-Adani Enterprises Futures
+F&O Top Gainers
+NIFTY 50 Futures
 Gold Future Price
 Natural Gas Future Price
 Zinc Future Price
 Gold MCX Option Chain
 Gold Mini MCX Option Chain
 Commodities Expiry Calendar
-Bse Sensex Options
-Tata Steel Options
-NTPC Options
-Bajaj Auto Options
-Indusind Bank Options
-Tata Motors Futures
-Infosys Futures
-Asian Paints Futures
-Lupin Futures
-Cipla Futures
-IDFC First Bank Futures
+F&O Top Losers
+NIFTY Bank Futures
 Gold Mini Future Price
 Natural Gas Mini Future Price
 Copper Future Price
 Crude Oil MCX Option Chain
 Silver MCX Option Chain
-Finnifty Options
-Infosys Options
-Asian Paints Options
-Coal India Options
-Ashok Leyland Options
-Tata Steel Futures
-BSE Sensex Futures
-Wipro Futures
-DLF Futures
-Bajaj Finance Futures
-Piramal Enterprises Futures
+NIFTY 50 Options
+Finnifty Futures
 Gold Ten Future Price
 Silver Future Price
 Aluminium Future Price
 Crude Oil Mini MCX Option Chain
 Silver Mini MCX Option Chain
-Tata Motors Options
-ITC Options
-ICICI Bank Options
-Adani Enterprises Options
-NIFTY 50 Futures
-Coal India Futures
-Axis Bank Futures
-Vedanta Futures
-Reliance Industries Futures
-Hindustan Copper Futures
+Bse Sensex Options
 Crude Oil Future Price
 Gold Guinea Future Price
 Silver Mini Future Price
 Electricity Future Price
 Natural Gas MCX Option Chain
 Zinc MCX Option Chain
-MF Screener
-Debt Mutual Funds
-Best Multicap Mutual funds
-Best Contra Mutual funds
-Best Conservative Hybrid Mutual funds
-SBI Contra Fund
-Nippon India Nifty 500 Momentum 50 Index Fund
-HDFC Balanced Advantage Fund
-Quant Mid Cap Fund
-Bank of India Small Cap Fund
-Quant Multi Asset Fund
-Nippon India
-TATA
-Bandhan
-Edelweiss
-HSBC
-Union
-Quantum
-Shriram
-Compare Mutual Funds
-Best Debt Mutual funds
-Best Large Cap Mutual funds
-Best Value Oriented Mutual funds
-Parag Parikh Flexi Cap Fund
-HDFC Mid Cap Opportunities Fund
-Motilal Oswal Nifty India Defence Index Fund
-ICICI Prudential India Opportunities Fund
+NVIDIA
+Tesla
+Take-Two Interactive Software
+Meta Platforms
+Apple
+Amazon
+Advanced Micro Devices
+Taiwan Semiconductor Manufacturing
+Anthropic
+Gold.com
+Berkshire Hathaway Class B
+JPMorgan Chase & Co
+SpaceX
+Micron Technology
+Invesco QQQ
+Bloom Energy
+Microsoft
+Google
+Sandisk
+Nike
+NFO
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+HDFC Flexi Cap Fund
 Kotak Small Cap Fund
-Canara Robeco Bluechip Equity Fund
-GrowwMF
-Motilal Oswal
-Aditya Birla
-Axis
-Bank of India
-Bajaj Finserv
-Helios
-ITI
-Trust
-MF Knowledge Centre
-Best Equity Mutual funds
-Best Small Cap Mutual funds
-Best Arbitrage Mutual funds
-Motilal Oswal Midcap Fund
-SBI Small Cap Fund
-HDFC Small Cap Fund
-Kotak Multicap Fund
-ICICI Prudential Infrastructure Fund
-Bandhan Nifty Alpha 50 Index Fund
 SBI
 Quant
 Mirae Asset
@@ -774,16 +689,13 @@ Mahindra Manulife
 Sundaram
 Samco
 Taurus
-Mutual Fund Houses
-Best Hybrid Mutual funds
-Best ELSS Mutual funds
-Best Dividend Yield Mutual funds
-Nippon India Small Cap Fund
-HDFC Flexi Cap Fund
-Tata Small Cap Fund
-Tata Ethical Fund
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+Motilal Oswal Nifty India Defence Index Fund
 Mirae Asset ELSS Tax Saver Fund
-Quant Infrastructure Fund
 HDFC
 PPFAS
 UTI
@@ -792,16 +704,13 @@ Zerodha
 Invesco
 Navi
 PGIM
-Mutual Funds Categories
-Best MidCap Mutual funds
-Best Sectoral Mutual funds
-Best Aggressive Hybrid Mutual funds
-Quant Small Cap Fund
-SBI Magnum Children's Benefit Fund
-UTI Nifty 50 Index Fund
-JM Flexicap Fund
-HSBC Small Cap Fund
-Franklin India Multi Cap Fund
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+Tata Small Cap Fund
+Canara Robeco Bluechip Equity Fund
 ICICI Prudential
 LIC
 Canara Robeco
@@ -810,6 +719,36 @@ Franklin Templeton
 NJ
 JM
 360 One
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Nippon India Small Cap Fund
+ICICI Prudential India Opportunities Fund
+Quant Infrastructure Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Mutual Fund Houses
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+HDFC Mid Cap Opportunities Fund
+Tata Ethical Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
 International
 Silver
 Midcap
@@ -829,29 +768,41 @@ Groww
 Gold
 Sensex
 Defence
-Groww Arbitrage Fund
-Groww ELSS Tax Saver Fund
-Groww Banking & Financial Services Fund
-Groww Gold ETF FOF
-Groww Gold ETF
-Groww Short Duration Fund
-Groww Aggressive Hybrid Fund
-Groww Nifty Smallcap 250 Index Fund
-Groww Multicap Fund
-Groww Nifty India Defence ETF
-Groww Liquid Fund
-Groww Dynamic Bond Fund
-Groww Nifty Non Cyclical Consumer Index Fund
-Groww Nifty India Railways PSU Index Fund
-Groww Nifty India Railways ETF
 Groww Large Cap Fund
-Groww Overnight Fund
-Groww Nifty EV & New Age Automotive ETF FoF
-Groww Nifty 200 ETF FoF
+Groww Short Term Fund
+Groww Nifty 200 ETF FOF
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty PSU Bank Fund
+Groww Gilt Fund
+Groww Multi Asset Allocation Fund
 Groww Value Fund
+Groww Liquid Fund
+Groww Nifty 500 Momentum 50 ETF FOF
+Groww Multicap Fund
+Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund
+Groww Silver ETF FOF
+Groww Nifty Capital Markets ETF FoF
 Groww Nifty Total Market Index Fund
-Groww Nifty India Defence ETF FoF
-Groww Silver ETF
+Groww Overnight Fund
+Groww Nifty Private Bank Index Fund
+Groww Nifty Next 50 Index Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww BSE Power ETF FOF
+Groww Multi Asset Omni FoF
+Groww Aggressive Hybrid Fund
+Groww Dynamic Term Fund
+Groww Arbitrage Fund
+Groww Money Market Fund
+Groww Nifty India Defence ETF FOF
+Groww Nifty India Internet ETF FoF
+Groww Nifty Midcap 150 Index Fund
+Groww ELSS Tax Saver Fund
+Groww Nifty EV New Age Automotive ETF FOF
+Groww Banking & Financial Services Fund
+Groww Small Cap Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty 50 Index Fund
+Groww BSE Hospitals ETF FoF
 SIP Calculator
 Brokerage Calculator
 RD Calculator
@@ -866,6 +817,7 @@ SWP Calculator
 Stock Average Calculator
 EPF Calculator
 TDS Calculator
+MTF Calculator
 MF Calculator
 SSY Calculator
 Income Tax Calculator
@@ -884,20 +836,15 @@ Closed IPOs
 SME IPOs
 IPO Subscription Status
 IPO Allotment Status
-NFO
-Pricing
-Trust & Safety
-Groww Digest
-Minor Demat Account
-Intraday
+Corporate Bonds
 Blog
 Investor Relations
 Invest in Gold
-Corporate Bonds
+HUF Demat Account
 Media & Press
 Gold Rates
 Invest in Silver
-HUF Demat Account
+Bonds IPO
 Careers
 Silver Rates
 Sitemap
@@ -905,6 +852,10 @@ About Us
 Help & Support
 Glossary
 NRI Demat Account
+Pricing
+Trust & Safety
+Groww Digest
+Minor Demat Account
 Others:
 NSE
 BSE
