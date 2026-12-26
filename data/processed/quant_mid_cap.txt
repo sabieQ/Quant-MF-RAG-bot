@@ -155,7 +155,7 @@ Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +5.8% | +14.1% | +18.5% | +15.8%
-Category average ( Equity Mid Cap ) | +12.6% | +15.9% | +17.4% | +18.4%
+Category average ( Equity Mid Cap ) | +12.0% | +15.5% | +17.5% | +18.2%
 Rank ( Equity Mid Cap ) | 37 | 22 | -- | --
 [TABLE END]
 Understand terms

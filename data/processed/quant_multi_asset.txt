@@ -69,10 +69,10 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-+15.11
++15.08
 %
 3Y annualised
-+0.18
+-0.07
 %
 1D
 NAV: 24 Dec '26
@@ -90,10 +90,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹58,058 |  | -3.24 %
-3 years | ₹1,80,000 | ₹2,00,555 |  | + 11.42 %
-5 years | ₹3,00,000 | ₹4,28,570 |  | + 42.86 %
-10 years | ₹6,00,000 | ₹16,89,279 |  | + 181.55 %
+1 year | ₹60,000 | ₹58,036 |  | -3.27 %
+3 years | ₹1,80,000 | ₹2,00,385 |  | + 11.33 %
+5 years | ₹3,00,000 | ₹4,28,058 |  | + 42.69 %
+10 years | ₹6,00,000 | ₹16,87,478 |  | + 181.25 %
 [TABLE END]
 Holdings (
 66
@@ -183,8 +183,8 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.1% | +16.5% | +17.5% | +14.9%
-Category average ( Hybrid Multi Asset Allocation ) | +12.5% | +12.8% | +12.8% | +11.8%
+Fund returns | +15.1% | +16.6% | +17.5% | +14.9%
+Category average ( Hybrid Multi Asset Allocation ) | +12.1% | +12.6% | +12.7% | +11.7%
 Rank ( Hybrid Multi Asset Allocation ) | 2 | 1 | -- | --
 [TABLE END]
 Understand terms
@@ -212,11 +212,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
-Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +4.22% | +15.58% | 11,537.94
-Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | +0.65% | +15.11% | 6,789.44
-Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +3.57% | +15.06% | 19,157.36
-Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.26% | +14.76% | 9,797.37
-Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -1.69% | +11.58% | 87,207.66
+Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +3.73% | +15.49% | 11,537.94
+Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | -0.14% | +15.08% | 6,789.44
+Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +3.21% | +14.95% | 19,157.36
+Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.21% | +14.74% | 9,797.37
+Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -1.96% | +11.43% | 87,207.66
 Compare
 [TABLE END]
 Fund management
