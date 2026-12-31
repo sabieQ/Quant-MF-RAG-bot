@@ -69,14 +69,14 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-+14.26
++14.29
 %
 3Y annualised
--0.25
++0.01
 %
 1D
-NAV: 29 Dec '26
-₹169.34
+NAV: 30 Dec '26
+₹167.92
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -90,10 +90,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹57,951 |  | -3.42 %
-3 years | ₹1,80,000 | ₹1,99,766 |  | + 10.98 %
-5 years | ₹3,00,000 | ₹4,26,424 |  | + 42.14 %
-10 years | ₹6,00,000 | ₹16,80,295 |  | + 180.05 %
+1 year | ₹60,000 | ₹57,965 |  | -3.39 %
+3 years | ₹1,80,000 | ₹1,99,738 |  | + 10.97 %
+5 years | ₹3,00,000 | ₹4,26,322 |  | + 42.11 %
+10 years | ₹6,00,000 | ₹16,79,399 |  | + 179.90 %
 [TABLE END]
 Holdings (
 66
@@ -101,17 +101,17 @@ Holdings (
 [TABLE START]
 Name | Sector | Instruments | Assets
 Bharti Airtel Ltd | Technology | Equity | 9.97%
-Repo | Unspecified | Repo | 8.34%
-Nippon India ETF Gold BeES IDCW | Unspecified | Mutual Fund | 6.97%
+Repo | Unspecified | Govt. Bond | 8.34%
+Nippon India ETF Gold BeES IDCW | Unspecified | MF Units | 6.97%
 Jio Platforms Ltd | Technology | Equity | 6.90%
-Quant Silver ETF-Growth | Unspecified | Mutual Fund | 6.11%
+Quant Silver ETF-Growth | Unspecified | MF Units | 6.11%
 Adani Enterprises Ltd | Materials | Equity | 6.09%
 Net Current Assets | Unspecified | Net Current Assets | 5.99%
 Adani Green Energy Ltd | Energy & Utilities | Equity | 5.97%
 Others Gold | Unspecified | Gold | 5.16%
 Aurobindo Pharma Ltd | Healthcare | Equity | 4.92%
 Indus Towers Ltd | Technology | Equity | 4.54%
-Silver Commodity | Unspecified | Silver Commodity | 4.47%
+Silver Commodity | Unspecified | Silver | 4.47%
 ITC Ltd | Consumer Staples | Equity | 3.76%
 Tata Consultancy Services Ltd | Technology | Equity | 3.02%
 ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 2.80%
@@ -120,52 +120,52 @@ Zydus Lifesciences Ltd | Healthcare | Equity | 2.36%
 ICICI Bank Ltd | Financial | Equity | 2.24%
 Black Box Ltd | Technology | Equity | 1.83%
 Larsen & Toubro Ltd | Industrials | Equity | 1.59%
-NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT CD 19JAN27 | Financial | Certificate of Deposit | 1.46%
-National Bank For Agriculture and Rural Development (04/02/2027) ** | Financial | Certificate of Deposit | 1.31%
+NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT CD 19JAN27 | Financial | Debt | 1.46%
+National Bank For Agriculture and Rural Development (04/02/2027) ** | Financial | Debt | 1.31%
 HDFC Bank Ltd | Financial | Equity | 0.98%
 Tata Steel Ltd | Materials | Equity | 0.93%
-GOVERNMENT OF INDIA 35152 GOI 18NV39 6.92 FV RS 100 | Entities | GOI Securities | 0.91%
+GOVERNMENT OF INDIA 35152 GOI 18NV39 6.92 FV RS 100 | Entities | Govt. Bond | 0.91%
 DLF Ltd | Real Estate | Equity | 0.84%
 Bajaj Finance Ltd | Financial | Equity | 0.81%
-GOVERNMENT OF INDIA 36940 364 DAYS TBILL 15JN27 FV RS 100 | Financial | Treasury Bills | 0.73%
-CANARA BANK CD 28JAN27 | Financial | Certificate of Deposit | 0.73%
-"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Treasury Bills | 0.73%
+GOVERNMENT OF INDIA 36940 364 DAYS TBILL 15JN27 FV RS 100 | Financial | Govt. Bond | 0.73%
+CANARA BANK CD 28JAN27 | Financial | Debt | 0.73%
+"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Govt. Bond | 0.73%
 Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 0.63%
-ICICI BANK LIMITED CD 19MAR27 | Financial | Certificate of Deposit | 0.58%
-Small Industries Development Bank of India (25/03/2027) # | Financial | Commercial Paper | 0.58%
-CANARA BANK CD 29JUN27 | Financial | Certificate of Deposit | 0.56%
+ICICI BANK LIMITED CD 19MAR27 | Financial | Debt | 0.58%
+Small Industries Development Bank of India (25/03/2027) # | Financial | Debt | 0.58%
+CANARA BANK CD 29JUN27 | Financial | Debt | 0.56%
 Adani Transmission Ltd | Energy & Utilities | Equity | 0.55%
 Bajaj Finserv Ltd | Financial | Equity | 0.51%
-GOVERNMENT OF INDIA 35031 GOI 07OT34 6.79 FV RS 100 | Entities | GOI Securities | 0.50%
+GOVERNMENT OF INDIA 35031 GOI 07OT34 6.79 FV RS 100 | Entities | Govt. Bond | 0.50%
 Varun Beverages Ltd | Consumer Staples | Equity | 0.46%
 Godrej Properties Ltd | Real Estate | Equity | 0.46%
 Biocon Ltd | Healthcare | Equity | 0.45%
 The Federal Bank Ltd | Financial | Equity | 0.43%
 Anand Rathi Share and Stock Brokers Ltd. | Financial | Equity | 0.36%
-Northern Arc Capital Ltd CP 04-Mar-2027 | Financial | Commercial Paper | 0.36%
-GOVERNMENT OF INDIA 37080 GOI 16FB31 6.36 FV RS 100 | Entities | GOI Securities | 0.36%
-STATE DEVELOPMENT LOAN 36823 GUJ 17DC34 7.27 FV RS 100 | Industrials | State Development Loan | 0.35%
-STATE DEVELOPMENT LOAN 34879 MH 04SP35 7.23 FV RS 100 | Unspecified | State Development Loan | 0.35%
-0% GOI  - 12SEP27 STRIPS | Entities | GOI Securities | 0.28%
-GOVERNMENT OF INDIA 36574 GOI 06OT35 6.48 FV RS 100 | Entities | GOI Securities | 0.28%
+Northern Arc Capital Ltd CP 04-Mar-2027 | Financial | Debt | 0.36%
+GOVERNMENT OF INDIA 37080 GOI 16FB31 6.36 FV RS 100 | Entities | Govt. Bond | 0.36%
+STATE DEVELOPMENT LOAN 36823 GUJ 17DC34 7.27 FV RS 100 | Industrials | Govt. Bond | 0.35%
+STATE DEVELOPMENT LOAN 34879 MH 04SP35 7.23 FV RS 100 | Unspecified | Govt. Bond | 0.35%
+0% GOI  - 12SEP27 STRIPS | Entities | Govt. Bond | 0.28%
+GOVERNMENT OF INDIA 36574 GOI 06OT35 6.48 FV RS 100 | Entities | Govt. Bond | 0.28%
 Premier Energies Ltd. | Energy & Utilities | Equity | 0.22%
-6.64% Government of India 16-Jun-2035 | Entities | GOI Securities | 0.16%
-GOVERNMENT OF INDIA 32584 GOI 06FB33 7.26 FV RS 100 | Entities | GOI Securities | 0.15%
-GOVERNMENT OF INDIA 32532 GOI SGRB 27JN33 7.29 FV RS 100 | Entities | GOI Securities | 0.15%
-GOVERNMENT OF INDIA 37223 364 DAYS TBILL 19MR27 FV RS 100 | Financial | Treasury Bills | 0.03%
-Quant Gilt Fund Direct - Growth | Unspecified | Mutual Fund | 0.02%
-The Federal Bank Ltd. | Financial | Futures | -0.42%
-Varun Beverages Ltd | Consumer Staples | Futures | -0.45%
-Biocon Ltd Futures | Healthcare | Futures | -0.46%
-Godrej Properties Ltd Futures | Real Estate | Futures | -0.46%
-Bajaj Finserv Ltd. | Financial | Futures | -0.51%
-DLF Ltd Futures | Real Estate | Futures | -0.85%
-Tata Steel Ltd Futures | Materials | Futures | -0.94%
-HDFC BANK LTD.^ | Financial | Futures | -0.98%
-Larsen & Toubro Ltd Futures | Industrials | Futures | -1.60%
-ICICI BANK LTD^ | Financial | Futures | -2.21%
-Aurobindo Pharma Ltd Futures | Healthcare | Futures | -2.37%
-LIFE INSURANCE CORPORATION OF INDIA^ | Financial | Futures | -2.78%
+6.64% Government of India 16-Jun-2035 | Entities | Govt. Bond | 0.16%
+GOVERNMENT OF INDIA 32584 GOI 06FB33 7.26 FV RS 100 | Entities | Govt. Bond | 0.15%
+GOVERNMENT OF INDIA 32532 GOI SGRB 27JN33 7.29 FV RS 100 | Entities | Govt. Bond | 0.15%
+GOVERNMENT OF INDIA 37223 364 DAYS TBILL 19MR27 FV RS 100 | Financial | Govt. Bond | 0.03%
+Quant Gilt Fund Direct - Growth | Unspecified | MF Units | 0.02%
+The Federal Bank Ltd. | Financial | Futures (Price Lock) | -0.42%
+Varun Beverages Ltd | Consumer Staples | Futures (Price Lock) | -0.45%
+Biocon Ltd Futures | Healthcare | Futures (Price Lock) | -0.46%
+Godrej Properties Ltd Futures | Real Estate | Futures (Price Lock) | -0.46%
+Bajaj Finserv Ltd. | Financial | Futures (Price Lock) | -0.51%
+DLF Ltd Futures | Real Estate | Futures (Price Lock) | -0.85%
+Tata Steel Ltd Futures | Materials | Futures (Price Lock) | -0.94%
+HDFC BANK LTD.^ | Financial | Futures (Price Lock) | -0.98%
+Larsen & Toubro Ltd Futures | Industrials | Futures (Price Lock) | -1.60%
+ICICI BANK LTD^ | Financial | Futures (Price Lock) | -2.21%
+Aurobindo Pharma Ltd Futures | Healthcare | Futures (Price Lock) | -2.37%
+LIFE INSURANCE CORPORATION OF INDIA^ | Financial | Futures (Price Lock) | -2.78%
 
 [TABLE END]
 Minimum investments
@@ -183,7 +183,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +14.3% | +16.3% | +17.5% | +14.8%
+Fund returns | +14.3% | +16.4% | +17.4% | +14.8%
 Category average ( Hybrid Multi Asset Allocation ) | +12.1% | +12.6% | +12.7% | +11.7%
 Rank ( Hybrid Multi Asset Allocation ) | 2 | 1 | -- | --
 [TABLE END]
@@ -212,11 +212,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
-Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +3.49% | +15.07% | 11,537.94
-Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +3.24% | +14.55% | 19,157.36
-Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.15% | +14.53% | 9,797.37
-Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | -1.29% | +14.26% | 6,789.44
-Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -1.91% | +10.98% | 87,207.66
+Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +3.76% | +15.08% | 11,537.94
+Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +3.50% | +14.50% | 19,157.36
+Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.64% | +14.48% | 9,797.37
+Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | -0.75% | +14.29% | 6,789.44
+Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -1.88% | +10.96% | 87,207.66
 Compare
 [TABLE END]
 Fund management
@@ -481,7 +481,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Multi Asset Allocation Fund Direct Growth
-Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 29 Dec 2026 is ₹169.34.
+Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 30 Dec 2026 is ₹167.92.
 The Quant Multi Asset Allocation Fund Direct Growth is rated High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 15 days.
 ;
 Investment Objective

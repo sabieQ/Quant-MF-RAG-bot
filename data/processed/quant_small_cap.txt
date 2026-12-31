@@ -69,14 +69,14 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-+10.55
++10.07
 %
 3Y annualised
-+0.26
+-1.29
 %
 1D
-NAV: 29 Dec '26
-₹307.06
+NAV: 30 Dec '26
+₹303.10
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -90,10 +90,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹63,570 |  | + 5.95 %
-3 years | ₹1,80,000 | ₹1,99,204 |  | + 10.67 %
-5 years | ₹3,00,000 | ₹4,38,194 |  | + 46.06 %
-10 years | ₹6,00,000 | ₹21,25,309 |  | + 254.22 %
+1 year | ₹60,000 | ₹62,849 |  | + 4.75 %
+3 years | ₹1,80,000 | ₹1,96,715 |  | + 9.29 %
+5 years | ₹3,00,000 | ₹4,32,479 |  | + 44.16 %
+10 years | ₹6,00,000 | ₹20,97,105 |  | + 249.52 %
 [TABLE END]
 Holdings (
 115
@@ -103,7 +103,7 @@ Name | Sector | Instruments | Assets
 Aegis Logistics Ltd | Energy & Utilities | Equity | 5.31%
 HFCL Ltd | Technology | Equity | 4.90%
 RBL Bank Ltd | Financial | Equity | 4.71%
-Nippon India Silver ETF - Growth | Unspecified | Mutual Fund | 4.52%
+Nippon India Silver ETF - Growth | Unspecified | MF Units | 4.52%
 Adani Enterprises Ltd | Materials | Equity | 4.00%
 Adani Power Ltd | Energy & Utilities | Equity | 3.66%
 Sona BLW Precision Forgings Ltd | Consumer Discretionary | Equity | 3.47%
@@ -122,16 +122,16 @@ Welspun India Ltd | Consumer Discretionary | Equity | 1.82%
 Indegene Ltd. | Healthcare | Equity | 1.75%
 Pfizer Ltd | Healthcare | Equity | 1.74%
 The Karnataka Bank Ltd | Financial | Equity | 1.60%
-Quant Silver ETF-Growth | Unspecified | Mutual Fund | 1.41%
+Quant Silver ETF-Growth | Unspecified | MF Units | 1.41%
 Usha Martin Ltd | Materials | Equity | 1.37%
 Welspun Enterprises Ltd | Industrials | Equity | 1.36%
-Repo | Unspecified | Repo | 1.35%
+Repo | Unspecified | Govt. Bond | 1.35%
 Bikaji Foods International Ltd | Consumer Staples | Equity | 1.31%
 Samvardhana Motherson International Ltd | Consumer Discretionary | Equity | 1.30%
 Ventive Hospitality Ltd. | Consumer Discretionary | Equity | 1.29%
 Zydus Wellness Ltd | Consumer Staples | Equity | 1.16%
 Strides Pharma Science Ltd | Healthcare | Equity | 1.09%
-Divi's Laboratories Ltd. | Healthcare | Futures | 1.05%
+Divi's Laboratories Ltd. | Healthcare | Futures (Price Lock) | 1.05%
 EPL Ltd | Materials | Equity | 1.04%
 HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/- | Technology | Equity | 1.04%
 Bayer CropScience Ltd | Materials | Equity | 0.99%
@@ -179,21 +179,21 @@ Sumitomo Chemical India Ltd | Materials | Equity | 0.16%
 Bata India Ltd | Consumer Discretionary | Equity | 0.15%
 Bharti Airtel Ltd | Technology | Equity | 0.15%
 Tata Consultancy Services Ltd | Technology | Equity | 0.14%
-91 DTB  (24-DEC-2026) | Financial | Treasury Bills | 0.14%
+91 DTB  (24-DEC-2026) | Financial | Govt. Bond | 0.14%
 Prime Securities Ltd | Financial | Equity | 0.14%
 Aequs Ltd. | Technology | Equity | 0.14%
-91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.14%
+91 DAYS TBILL RED 10-12-2026 | Financial | Govt. Bond | 0.14%
 Indiabulls Real Estate Ltd | Real Estate | Equity | 0.12%
-91 Days Treasury Bill 25-Feb-2027 | Financial | Treasury Bills | 0.11%
+91 Days Treasury Bill 25-Feb-2027 | Financial | Govt. Bond | 0.11%
 Ravindra Energy Ltd | Energy & Utilities | Equity | 0.10%
 Oriental Hotels Ltd | Consumer Discretionary | Equity | 0.10%
-91 DTB  (17-DEC-2026) | Financial | Treasury Bills | 0.10%
+91 DTB  (17-DEC-2026) | Financial | Govt. Bond | 0.10%
 Orissa Minerals Development Company Ltd | Materials | Equity | 0.10%
 Capacite Infraprojects Ltd | Industrials | Equity | 0.09%
 Texmaco Infrastructure & Holdings Ltd | Real Estate | Equity | 0.09%
 Bharat Heavy Electricals Ltd | Industrials | Equity | 0.08%
 Intellect Design Arena Ltd | Technology | Equity | 0.08%
-91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 0.08%
+91 Days Treasury Bill 03-Dec-2026 | Financial | Govt. Bond | 0.08%
 Sula Vineyards Ltd | Consumer Staples | Equity | 0.07%
 Rishabh Instruments Ltd. | Industrials | Equity | 0.07%
 Sudarshan Chemical Industries Ltd | Materials | Equity | 0.06%
@@ -201,7 +201,7 @@ Newgen Software Technologies Ltd | Technology | Equity | 0.06%
 Sanofi India Ltd | Healthcare | Equity | 0.06%
 Mahindra Holidays & Resorts India Ltd | Consumer Discretionary | Equity | 0.06%
 Sai Silks (Kalamandir) Ltd. | Consumer Discretionary | Equity | 0.06%
-"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Treasury Bills | 0.05%
+"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100" | Financial | Govt. Bond | 0.05%
 PTC India Ltd | Energy & Utilities | Equity | 0.05%
 SFC Environmental Technologies Ltd. | Industrials | Equity | 0.04%
 Vishnu Prakash R Punglia Ltd. | Industrials | Equity | 0.04%
@@ -213,8 +213,8 @@ Punjab Alkalies & Chemicals Ltd | Materials | Equity | 0.02%
 Prabha Energy Ltd | Energy & Utilities | Equity | 0.02%
 Kalyani Steels Ltd | Materials | Equity | 0.01%
 Om Infra Ltd | Industrials | Equity | 0.00%
-Net Payables | Unspecified | Net Payables | -0.20%
-Anand Rathi Wealth Ltd. | Financial | Futures | -0.77%
+Net Payables | Unspecified | Payables (Due Out) | -0.20%
+Anand Rathi Wealth Ltd. | Financial | Futures (Price Lock) | -0.77%
 
 [TABLE END]
 Minimum investments
@@ -232,7 +232,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +10.6% | +17.5% | +20.1% | +17.0%
+Fund returns | +10.1% | +17.2% | +20.0% | +16.9%
 Category average ( Equity Small Cap ) | +11.8% | +15.8% | +18.8% | +19.9%
 Rank ( Equity Small Cap ) | 17 | 4 | -- | --
 [TABLE END]
@@ -261,11 +261,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
-Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.74% | +20.59% | 19,297.84
-Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +25.69% | +18.27% | 3,936.31
-Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +9.80% | +16.57% | 38,707.51
-Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +12.52% | +10.55% | 35,265.52
-Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +10.16% | +10.04% | 82,507.19
+Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.39% | +20.34% | 19,297.84
+Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.88% | +17.86% | 3,936.31
+Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.53% | +15.99% | 38,707.51
+Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +11.04% | +10.07% | 35,265.52
+Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.93% | +9.53% | 82,507.19
 Compare
 [TABLE END]
 Fund management
@@ -530,7 +530,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Small Cap Fund Direct Plan Growth
-Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 29 Dec 2026 is ₹307.06.
+Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 30 Dec 2026 is ₹303.10.
 The Quant Small Cap Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 3 months.
 ;
 Investment Objective
