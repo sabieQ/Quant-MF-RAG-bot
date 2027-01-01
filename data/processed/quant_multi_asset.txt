@@ -69,14 +69,14 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-+14.29
++13.96
 %
 3Y annualised
-+0.01
+-0.84
 %
 1D
-NAV: 30 Dec '26
-₹167.92
+NAV: 31 Dec '26
+₹169.14
 Min. for SIP
 ₹1,000
 Fund size (AUM)
@@ -90,10 +90,10 @@ Monthly investment
 ₹5,000
 [TABLE START]
 Over the past | Total investment | Would've become | Historic returns | Returns
-1 year | ₹60,000 | ₹57,965 |  | -3.39 %
-3 years | ₹1,80,000 | ₹1,99,738 |  | + 10.97 %
-5 years | ₹3,00,000 | ₹4,26,322 |  | + 42.11 %
-10 years | ₹6,00,000 | ₹16,79,399 |  | + 179.90 %
+1 year | ₹60,000 | ₹57,560 |  | -4.07 %
+3 years | ₹1,80,000 | ₹1,98,110 |  | + 10.06 %
+5 years | ₹3,00,000 | ₹4,22,666 |  | + 40.89 %
+10 years | ₹6,00,000 | ₹16,64,246 |  | + 177.37 %
 [TABLE END]
 Holdings (
 66
@@ -183,7 +183,7 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 [TABLE START]
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +14.3% | +16.4% | +17.4% | +14.8%
+Fund returns | +14.0% | +16.2% | +17.3% | +14.8%
 Category average ( Hybrid Multi Asset Allocation ) | +12.1% | +12.6% | +12.7% | +11.7%
 Rank ( Hybrid Multi Asset Allocation ) | 2 | 1 | -- | --
 [TABLE END]
@@ -212,11 +212,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Compare similar funds
 [TABLE START]
  | Name | 1Y | 3Y | Fund Size(Cr)
-Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +3.76% | +15.08% | 11,537.94
-Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +3.50% | +14.50% | 19,157.36
-Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.64% | +14.48% | 9,797.37
-Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | -0.75% | +14.29% | 6,789.44
-Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -1.88% | +10.96% | 87,207.66
+Select DSP Multi Asset Allocation Fund Direct Growth to compare | DSP Multi Asset Allocation Fund Direct Growth | +2.91% | +14.85% | 11,537.94
+Select WhiteOak Capital Multi Asset Allocation Fund Direct Growth to compare | WhiteOak Capital Multi Asset Allocation Fund Direct Growth | +6.00% | +14.27% | 9,797.37
+Select Nippon India Multi Asset Allocation Fund Direct Growth to compare | Nippon India Multi Asset Allocation Fund Direct Growth | +2.48% | +14.17% | 19,157.36
+Select Quant Multi Asset Allocation Fund Direct Growth to compare | Quant Multi Asset Allocation Fund Direct Growth | -1.38% | +13.96% | 6,789.44
+Select ICICI Prudential Multi Asset Allocation Fund Direct Growth to compare | ICICI Prudential Multi Asset Allocation Fund Direct Growth | -3.20% | +10.60% | 87,207.66
 Compare
 [TABLE END]
 Fund management
@@ -481,7 +481,7 @@ Quant Nifty Next 50 Index Fund Direct Growth
 Quant Diversified Equity All Cap Active FOF Direct Growth
 About
 Quant Multi Asset Allocation Fund Direct Growth
-Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 30 Dec 2026 is ₹167.92.
+Quant Multi Asset Allocation Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Multi Asset Allocation Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 31 Dec 2026 is ₹169.14.
 The Quant Multi Asset Allocation Fund Direct Growth is rated High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 15 days.
 ;
 Investment Objective
@@ -559,7 +559,7 @@ Bonds
 Credit
 US Stocks
 © 2016-
-2026
+2027
 Groww. All rights reserved.
 Version:
 8.3.6
